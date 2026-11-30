@@ -28,6 +28,12 @@
     "lbl:bbox":"22.07456,37.48627,22.11456,37.52627",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8979738747490: \"60740327-4650-4fa9-83cb-2018ad853859\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":10054929
+        "gn:id":10054929,
+        "ovtr:id":"60740327-4650-4fa9-83cb-2018ad853859"
     },
     "wof:country":"GR",
     "wof:geomhash":"43e2313b810a09af78557c25315a26c4",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1327364669,
-    "wof:lastmodified":1566640477,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ano Kalyvia Syrnas",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

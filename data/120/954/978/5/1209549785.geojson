@@ -28,6 +28,12 @@
     "lbl:bbox":"23.1916,38.98978,23.2316,39.02978",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8611774895183: \"f25beaa7-a55e-4b8f-a9f6-22cbb2dac32e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -85,7 +91,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6621630
+        "gn:id":6621630,
+        "ovtr:id":"f25beaa7-a55e-4b8f-a9f6-22cbb2dac32e"
     },
     "wof:country":"GR",
     "wof:geomhash":"8b8fbd4a0d99148b4f4af52a136c77d1",
@@ -96,7 +103,7 @@
         }
     ],
     "wof:id":1209549785,
-    "wof:lastmodified":1566641047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pefki",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

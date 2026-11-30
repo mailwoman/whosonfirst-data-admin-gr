@@ -28,6 +28,12 @@
     "lbl:bbox":"22.97441,36.16744,23.01441,36.20744",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8125117969822: \"901eefed-b521-4e3d-8866-c660916bc032\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -54,7 +60,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260392
+        "gn:id":260392,
+        "ovtr:id":"901eefed-b521-4e3d-8866-c660916bc032"
     },
     "wof:country":"GR",
     "wof:geomhash":"dd337cbdc8535e66062e71d7949408df",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1293625455,
-    "wof:lastmodified":1566640805,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katsouni",
     "wof:parent_id":85684697,
     "wof:placetype":"locality",

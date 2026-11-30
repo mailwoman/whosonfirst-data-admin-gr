@@ -28,6 +28,12 @@
     "lbl:bbox":"20.71464,38.92858,20.75464,38.96858",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8755033187997: \"881a7c7c-d591-418a-b5d5-85e64adf7073\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255867
+        "gn:id":255867,
+        "ovtr:id":"881a7c7c-d591-418a-b5d5-85e64adf7073"
     },
     "wof:country":"GR",
     "wof:geomhash":"c333d20ffaf5ef93af3d689f748241c9",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1209750485,
-    "wof:lastmodified":1566641160,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pantokratoras",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

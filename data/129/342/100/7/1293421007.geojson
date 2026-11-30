@@ -28,6 +28,12 @@
     "lbl:bbox":"24.84335,35.32482,24.88335,35.36482",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555308956686: \"c5af9282-e18a-4efb-b1be-c0506dba248c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252970
+        "gn:id":252970,
+        "ovtr:id":"c5af9282-e18a-4efb-b1be-c0506dba248c"
     },
     "wof:country":"GR",
     "wof:geomhash":"86c123223c71449eb7b983e4d2665983",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293421007,
-    "wof:lastmodified":1566640904,
+    "wof:lastmodified":1796066469,
     "wof:name":"Theodhora",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

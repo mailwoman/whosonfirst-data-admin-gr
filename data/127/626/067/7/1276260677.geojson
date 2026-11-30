@@ -28,6 +28,12 @@
     "lbl:bbox":"23.06931,37.61306,23.10931,37.65306",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8964017819482: \"bedd12c6-9a1c-4beb-8de6-9ce1e2732173\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264021
+        "gn:id":264021,
+        "ovtr:id":"bedd12c6-9a1c-4beb-8de6-9ce1e2732173"
     },
     "wof:country":"GR",
     "wof:geomhash":"160cb07e85857a102edc95e3c0e86cc3",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1276260677,
-    "wof:lastmodified":1566640950,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayios Andreas",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

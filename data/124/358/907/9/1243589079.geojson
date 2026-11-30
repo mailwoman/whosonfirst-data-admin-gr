@@ -28,6 +28,12 @@
     "lbl:bbox":"24.82747,35.31088,24.86747,35.35088",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8818859264155: \"57d95e98-2d25-4efe-9955-56cbcc8f1109\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252551
+        "gn:id":252551,
+        "ovtr:id":"57d95e98-2d25-4efe-9955-56cbcc8f1109"
     },
     "wof:country":"GR",
     "wof:geomhash":"58417dc38ebe769d090431b4e4676205",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243589079,
-    "wof:lastmodified":1566642241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsakhiana",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

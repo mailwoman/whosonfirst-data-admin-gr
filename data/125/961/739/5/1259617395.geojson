@@ -28,6 +28,12 @@
     "lbl:bbox":"26.07125,34.99537,26.11125,35.03537",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8617433788517: \"8814dad0-148b-47d6-b169-c5f3a73b6633\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8611949
+        "gn:id":8611949,
+        "ovtr:id":"8814dad0-148b-47d6-b169-c5f3a73b6633"
     },
     "wof:country":"GR",
     "wof:geomhash":"3a959285b7160e1c7329c818b6a72355",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259617395,
-    "wof:lastmodified":1566642337,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aspolithos",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

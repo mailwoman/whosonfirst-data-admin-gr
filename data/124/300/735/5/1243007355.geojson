@@ -29,6 +29,12 @@
     "lbl:bbox":"21.97386,37.51423,22.01386,37.55423",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8337971819571: \"1e37b9e4-7f64-4bec-9b65-72cb23cfd5b5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,6 +57,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":254082,
+        "ovtr:id":"1e37b9e4-7f64-4bec-9b65-72cb23cfd5b5",
         "wk:page":"Sarakini"
     },
     "wof:country":"GR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1243007355,
-    "wof:lastmodified":1566642177,
+    "wof:lastmodified":1796066469,
     "wof:name":"Sarakinion",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

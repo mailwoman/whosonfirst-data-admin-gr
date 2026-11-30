@@ -18,6 +18,12 @@
     "lbl:longitude":21.69944,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8276651437870: \"cf173789-1929-40c7-9d30-9b201b7ab6c3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -63,6 +69,7 @@
     "wof:concordances":{
         "gn:id":252349,
         "gp:id":964038,
+        "ovtr:id":"cf173789-1929-40c7-9d30-9b201b7ab6c3",
         "qs_pg:id":1285388
     },
     "wof:country":"GR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1125859803,
-    "wof:lastmodified":1566642069,
+    "wof:lastmodified":1796066469,
     "wof:name":"Valamandrion",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

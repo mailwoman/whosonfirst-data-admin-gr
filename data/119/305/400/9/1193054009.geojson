@@ -29,6 +29,12 @@
     "lbl:bbox":"25.11492,34.98692,25.15492,35.02692",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796186127741: \"87332e1a-7a4e-41f6-8104-626d9cad1915\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262995
+        "gn:id":262995,
+        "ovtr:id":"87332e1a-7a4e-41f6-8104-626d9cad1915"
     },
     "wof:country":"GR",
     "wof:geomhash":"7486cf2601061dfc82a477dbd57c9cde",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193054009,
-    "wof:lastmodified":1566641180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhorakion",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

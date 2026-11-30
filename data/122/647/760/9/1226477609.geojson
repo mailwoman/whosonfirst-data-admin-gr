@@ -28,6 +28,12 @@
     "lbl:bbox":"22.19936,39.25374,22.23936,39.29374",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723761808125: \"d2193f75-6f61-44bd-9e71-1b7647437d67\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256494
+        "gn:id":256494,
+        "ovtr:id":"d2193f75-6f61-44bd-9e71-1b7647437d67"
     },
     "wof:country":"GR",
     "wof:geomhash":"15a7cbc82effd73cd97ea1ea4ddec207",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226477609,
-    "wof:lastmodified":1566642461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neon Ikonion",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

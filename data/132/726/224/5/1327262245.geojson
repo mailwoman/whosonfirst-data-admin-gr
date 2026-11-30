@@ -29,6 +29,12 @@
     "lbl:bbox":"22.27978,36.80378,22.31978,36.84378",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232514256491: \"b0473bb8-24db-4b02-b042-176cb5189497\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":254319
+        "gn:id":254319,
+        "ovtr:id":"b0473bb8-24db-4b02-b042-176cb5189497"
     },
     "wof:country":"GR",
     "wof:geomhash":"b3c60d5165fcabbafc1e748c9bcf099c",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1327262245,
-    "wof:lastmodified":1566640575,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ringlia",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

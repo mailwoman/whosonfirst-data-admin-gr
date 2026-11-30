@@ -18,6 +18,12 @@
     "lbl:longitude":20.28694,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663228841097: \"e6fa19c8-f035-4a76-ae82-a97e9fd1f4b1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":251636,
+        "ovtr:id":"e6fa19c8-f035-4a76-ae82-a97e9fd1f4b1",
         "qs_pg:id":546398
     },
     "wof:country":"GR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1126041203,
-    "wof:lastmodified":1566641728,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vr\u00fdsi",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

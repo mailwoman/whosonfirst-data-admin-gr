@@ -18,6 +18,12 @@
     "lbl:longitude":25.04042,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8129800184861: \"12aab710-d750-4b9e-a036-6feb1de58fd4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -60,6 +66,7 @@
     "wof:concordances":{
         "gn:id":252040,
         "gp:id":964471,
+        "ovtr:id":"12aab710-d750-4b9e-a036-6feb1de58fd4",
         "qs_pg:id":1285427
     },
     "wof:country":"GR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1125944821,
-    "wof:lastmodified":1566641597,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veneraton",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

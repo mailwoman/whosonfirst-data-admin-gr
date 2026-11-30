@@ -28,6 +28,12 @@
     "lbl:bbox":"22.11239,38.05903,22.15239,38.09903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8650749212291: \"d9401aa8-a87d-4d46-810e-6773b109888f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":254164
+        "gn:id":254164,
+        "ovtr:id":"d9401aa8-a87d-4d46-810e-6773b109888f"
     },
     "wof:country":"GR",
     "wof:geomhash":"23e5c1bc726b68ba53b4eb25361d762f",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276690547,
-    "wof:lastmodified":1566640962,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rogoi",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

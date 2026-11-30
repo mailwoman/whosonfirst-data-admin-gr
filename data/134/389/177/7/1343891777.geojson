@@ -28,6 +28,12 @@
     "lbl:bbox":"24.66849,35.30637,24.70849,35.34637",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8227578203856: \"01cff728-4517-40ac-9f79-0e62cd7836bf\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264830
+        "gn:id":264830,
+        "ovtr:id":"01cff728-4517-40ac-9f79-0e62cd7836bf"
     },
     "wof:country":"GR",
     "wof:geomhash":"0c8e3abbc68fb93a42948962f6a5fae5",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1343891777,
-    "wof:lastmodified":1566640729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ano Tripado",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

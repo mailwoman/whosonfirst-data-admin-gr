@@ -28,6 +28,12 @@
     "lbl:bbox":"22.17531,39.81247,22.21531,39.85247",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8927370339430: \"969b6385-117d-441e-9aa8-4082d60606e0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265677
+        "gn:id":265677,
+        "ovtr:id":"969b6385-117d-441e-9aa8-4082d60606e0"
     },
     "wof:country":"GR",
     "wof:geomhash":"7db7e566a8c1fc46cfd34d48032717ed",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1343296655,
-    "wof:lastmodified":1566640717,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aetorachi",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

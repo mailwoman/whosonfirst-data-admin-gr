@@ -28,6 +28,12 @@
     "lbl:bbox":"25.4827,35.15535,25.5227,35.19535",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8820719834789: \"ae3a5048-cd75-4882-aebe-b7fc3046eaa1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":263865
+        "gn:id":263865,
+        "ovtr:id":"ae3a5048-cd75-4882-aebe-b7fc3046eaa1"
     },
     "wof:country":"GR",
     "wof:geomhash":"010a06e8d8e6546b2fb0495a0c7d8d69",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242910511,
-    "wof:lastmodified":1566642262,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayios Konstandinos",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

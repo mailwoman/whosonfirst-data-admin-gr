@@ -28,6 +28,12 @@
     "lbl:bbox":"21.75209,37.28479,21.79209,37.32479",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8423383129885: \"bb3e4295-d484-4741-a911-92c03f1c027c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262027
+        "gn:id":262027,
+        "ovtr:id":"bb3e4295-d484-4741-a911-92c03f1c027c"
     },
     "wof:country":"GR",
     "wof:geomhash":"fe834af72bcf1f8679ec928dc4beecea",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1360121333,
-    "wof:lastmodified":1566641354,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glykorizi",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

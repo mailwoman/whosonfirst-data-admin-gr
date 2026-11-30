@@ -28,6 +28,12 @@
     "lbl:bbox":"21.77406,38.53689,21.81406,38.57689",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8267319118653: \"53260cef-d05b-43fe-a944-0a51d447115b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262989
+        "gn:id":262989,
+        "ovtr:id":"53260cef-d05b-43fe-a944-0a51d447115b"
     },
     "wof:country":"GR",
     "wof:geomhash":"9875f83f6f4ae027dd016c9bdbc885e8",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243097923,
-    "wof:lastmodified":1566642183,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dorvitsia",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

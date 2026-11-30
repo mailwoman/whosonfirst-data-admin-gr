@@ -28,6 +28,12 @@
     "lbl:bbox":"21.17138,39.10006,21.21138,39.14006",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874514698617: \"246ac578-1b2a-4bb1-8fb4-04d57161383e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262344
+        "gn:id":262344,
+        "ovtr:id":"246ac578-1b2a-4bb1-8fb4-04d57161383e"
     },
     "wof:country":"GR",
     "wof:geomhash":"688988666663c2b9eccb6fe26418af49",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1309745893,
-    "wof:lastmodified":1566641584,
+    "wof:lastmodified":1796066469,
     "wof:name":"Palia Floriada",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

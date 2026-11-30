@@ -28,6 +28,12 @@
     "lbl:bbox":"24.51655,38.83161,24.55655,38.87161",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8031501351598: \"4a0c97a5-ff19-4a10-aa39-3179455679fb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8129106
+        "gn:id":8129106,
+        "ovtr:id":"4a0c97a5-ff19-4a10-aa39-3179455679fb"
     },
     "wof:country":"GR",
     "wof:geomhash":"53046ade59eca84b7c3337a069bd913d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310238739,
-    "wof:lastmodified":1566641261,
+    "wof:lastmodified":1796066469,
     "wof:name":"Acheroynes",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

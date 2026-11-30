@@ -29,6 +29,12 @@
     "lbl:bbox":"24.57375,35.23613,24.61375,35.27613",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975050238911: \"48e4bc19-7fc8-4252-87b4-460459e286ea\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255881
+        "gn:id":255881,
+        "ovtr:id":"48e4bc19-7fc8-4252-87b4-460459e286ea"
     },
     "wof:country":"GR",
     "wof:geomhash":"d9c975c78f128950b10ee976e0d5b28d",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343395851,
-    "wof:lastmodified":1566640613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pandanassa",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

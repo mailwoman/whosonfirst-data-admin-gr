@@ -28,6 +28,12 @@
     "lbl:bbox":"22.54394,39.70225,22.58394,39.74225",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8677068913936: \"a7c107e2-f0e3-44ce-98ae-6657bbd598d5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":253449
+        "gn:id":253449,
+        "ovtr:id":"a7c107e2-f0e3-44ce-98ae-6657bbd598d5"
     },
     "wof:country":"GR",
     "wof:geomhash":"cc215e6b7995dcbbb449bcacb22be2d1",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1309834763,
-    "wof:lastmodified":1566641553,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cheimadio",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

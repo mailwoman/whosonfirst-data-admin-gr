@@ -29,6 +29,12 @@
     "lbl:bbox":"25.1883,34.99446,25.2283,35.03446",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8440666030761: \"7d45f0b8-7b6c-4fec-a5a7-63dc0095c355\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257196
+        "gn:id":257196,
+        "ovtr:id":"7d45f0b8-7b6c-4fec-a5a7-63dc0095c355"
     },
     "wof:country":"GR",
     "wof:geomhash":"af0fbcc3a777d099883b8563d85477fc",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1226571951,
-    "wof:lastmodified":1566642417,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesokhorion",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"24.0887,38.59649,24.1287,38.63649",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8282510300228: \"2e06711b-8ae2-4761-80c9-421215c1257b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262684
+        "gn:id":262684,
+        "ovtr:id":"2e06711b-8ae2-4761-80c9-421215c1257b"
     },
     "wof:country":"GR",
     "wof:geomhash":"d06e3f43348a1771999ef52f0ab8e4ef",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293135745,
-    "wof:lastmodified":1566640856,
+    "wof:lastmodified":1796066469,
     "wof:name":"Enoria",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

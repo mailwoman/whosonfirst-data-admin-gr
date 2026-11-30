@@ -28,6 +28,12 @@
     "lbl:bbox":"23.97079,38.52776,24.01079,38.56776",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8483504688819: \"cf9187f1-cfbc-4d01-b4e4-02b12f0b31bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257772
+        "gn:id":257772,
+        "ovtr:id":"cf9187f1-cfbc-4d01-b4e4-02b12f0b31bc"
     },
     "wof:country":"GR",
     "wof:geomhash":"087c9bf33a92ae04d3d447573a39088e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327367857,
-    "wof:lastmodified":1566640471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Manikia",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

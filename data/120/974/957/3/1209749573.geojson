@@ -28,6 +28,12 @@
     "lbl:bbox":"23.02303,40.89596,23.06303,40.93596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8970848520351: \"f1bbddf4-218a-4aa1-a132-b67eb5008360\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -81,7 +87,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":734147
+        "gn:id":734147,
+        "ovtr:id":"f1bbddf4-218a-4aa1-a132-b67eb5008360"
     },
     "wof:country":"GR",
     "wof:geomhash":"c63230789e9f1831acb4a1e6364147e8",
@@ -94,7 +101,7 @@
         }
     ],
     "wof:id":1209749573,
-    "wof:lastmodified":1566641146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stefania",
     "wof:parent_id":85684637,
     "wof:placetype":"locality",

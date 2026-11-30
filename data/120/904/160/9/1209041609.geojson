@@ -28,6 +28,12 @@
     "lbl:bbox":"23.02906,38.87928,23.06906,38.91928",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8872502958834: \"a96a3540-53cc-4957-b6be-27e7c1843d59\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -76,7 +82,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252238
+        "gn:id":252238,
+        "ovtr:id":"a96a3540-53cc-4957-b6be-27e7c1843d59"
     },
     "wof:country":"GR",
     "wof:geomhash":"36513fe5e45a451bbd089424bb635937",
@@ -87,7 +94,7 @@
         }
     ],
     "wof:id":1209041609,
-    "wof:lastmodified":1566641122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varvara",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

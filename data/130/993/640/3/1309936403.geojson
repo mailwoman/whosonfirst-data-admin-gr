@@ -28,6 +28,12 @@
     "lbl:bbox":"21.54917,37.70468,21.58917,37.74468",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8976761129130: \"17663df3-75ff-40db-83fd-a01547f8d26f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11524209
+        "gn:id":11524209,
+        "ovtr:id":"17663df3-75ff-40db-83fd-a01547f8d26f"
     },
     "wof:country":"GR",
     "wof:geomhash":"2b8aad001835277e5f5e1a0530bf6de5",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1309936403,
-    "wof:lastmodified":1566641569,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agios Georgios Lazoiou",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

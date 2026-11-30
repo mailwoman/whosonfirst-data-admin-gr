@@ -28,6 +28,12 @@
     "lbl:bbox":"21.9097,38.52135,21.9497,38.56135",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8620887387879: \"055e1148-3277-4ab6-a107-f6bfb60abb9f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264470
+        "gn:id":264470,
+        "ovtr:id":"055e1148-3277-4ab6-a107-f6bfb60abb9f"
     },
     "wof:country":"GR",
     "wof:geomhash":"75bba53c70d39fd4964cb15679cf62fd",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1243485689,
-    "wof:lastmodified":1566642223,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aspria",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

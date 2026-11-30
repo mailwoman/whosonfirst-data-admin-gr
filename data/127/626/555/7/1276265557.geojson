@@ -28,6 +28,12 @@
     "lbl:bbox":"23.55598,35.37349,23.59598,35.41349",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8178218048457: \"9570b261-542c-4057-8037-331e26694f2f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8473265
+        "gn:id":8473265,
+        "ovtr:id":"9570b261-542c-4057-8037-331e26694f2f"
     },
     "wof:country":"GR",
     "wof:geomhash":"3e448e5585fcbe04c87f7c6cd30586ea",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276265557,
-    "wof:lastmodified":1566640945,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tsigkouniana",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

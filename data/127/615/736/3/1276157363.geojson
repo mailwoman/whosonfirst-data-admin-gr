@@ -29,6 +29,12 @@
     "lbl:bbox":"23.9556,38.49258,23.9956,38.53258",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8761383174462: \"c4ebec55-c12e-4671-8e3c-d258b0e24743\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252976
+        "gn:id":252976,
+        "ovtr:id":"c4ebec55-c12e-4671-8e3c-d258b0e24743"
     },
     "wof:country":"GR",
     "wof:geomhash":"caef3afc60122cc0f427134aa08f8dd8",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276157363,
-    "wof:lastmodified":1566640998,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tharounia",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

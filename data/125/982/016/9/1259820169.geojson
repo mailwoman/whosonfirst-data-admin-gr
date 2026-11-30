@@ -28,6 +28,12 @@
     "lbl:bbox":"22.35347,39.3115,22.39347,39.3515",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8112938798594: \"38587593-64c6-4d1b-9728-e080389359ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -78,7 +84,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252182
+        "gn:id":252182,
+        "ovtr:id":"38587593-64c6-4d1b-9728-e080389359ba"
     },
     "wof:country":"GR",
     "wof:geomhash":"ed3dc799419baf6bb52bde95ba9eabca",
@@ -91,7 +98,7 @@
         }
     ],
     "wof:id":1259820169,
-    "wof:lastmodified":1566642336,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vasili",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"24.49998,35.20013,24.53998,35.24013",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022944000959: \"85c1890c-3bf4-415a-a43f-92800d538a05\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":263256
+        "gn:id":263256,
+        "ovtr:id":"85c1890c-3bf4-415a-a43f-92800d538a05"
     },
     "wof:country":"GR",
     "wof:geomhash":"52b7e60b9536b79b741449f97a277fd8",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209546953,
-    "wof:lastmodified":1566641047,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dhariviana",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

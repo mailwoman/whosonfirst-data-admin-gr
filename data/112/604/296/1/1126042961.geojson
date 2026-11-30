@@ -18,6 +18,12 @@
     "lbl:longitude":20.4375,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8256540943009: \"ccc6a921-899a-486d-aa07-f2bf33125586\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -61,6 +67,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":264211,
+        "ovtr:id":"ccc6a921-899a-486d-aa07-f2bf33125586",
         "qs_pg:id":546899
     },
     "wof:country":"GR",
@@ -75,7 +82,7 @@
         }
     ],
     "wof:id":1126042961,
-    "wof:lastmodified":1566641750,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ag\u00eda Mar\u00edna",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

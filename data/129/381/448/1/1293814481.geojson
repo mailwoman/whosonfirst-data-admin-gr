@@ -29,6 +29,12 @@
     "lbl:bbox":"23.61245,38.60609,23.65245,38.64609",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8876702642728: \"93e6d837-27c4-4989-99ef-696b898bc657\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":259419
+        "gn:id":259419,
+        "ovtr:id":"93e6d837-27c4-4989-99ef-696b898bc657"
     },
     "wof:country":"GR",
     "wof:geomhash":"dc27613045220575681e38bcc406cee1",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293814481,
-    "wof:lastmodified":1566640910,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kondodhespotion",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

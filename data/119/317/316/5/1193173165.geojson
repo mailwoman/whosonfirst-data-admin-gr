@@ -28,6 +28,12 @@
     "lbl:bbox":"20.15725,39.16694,20.19725,39.20694",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8380505024205: \"e06c4fc4-1c29-4dda-b642-db213f185fe9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252070
+        "gn:id":252070,
+        "ovtr:id":"e06c4fc4-1c29-4dda-b642-db213f185fe9"
     },
     "wof:country":"GR",
     "wof:geomhash":"6b6d8baa5fee88eb09df5fe0298a56cb",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1193173165,
-    "wof:lastmodified":1566641196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Veliantatika",
     "wof:parent_id":85684693,
     "wof:placetype":"locality",

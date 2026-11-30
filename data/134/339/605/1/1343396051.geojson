@@ -29,6 +29,12 @@
     "lbl:bbox":"25.20512,34.97126,25.24512,35.01126",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8344007680670: \"7ab5b43e-ffeb-4bb2-a899-84c7566a853e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265481
+        "gn:id":265481,
+        "ovtr:id":"7ab5b43e-ffeb-4bb2-a899-84c7566a853e"
     },
     "wof:country":"GR",
     "wof:geomhash":"893e23618f4f3ce270665705ee414fbd",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343396051,
-    "wof:lastmodified":1566640605,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akhendrias",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

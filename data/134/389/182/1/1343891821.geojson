@@ -28,6 +28,12 @@
     "lbl:bbox":"23.82181,38.50194,23.86181,38.54194",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8298767706313: \"55ab12ae-85df-4694-9485-64a44b022766\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256885
+        "gn:id":256885,
+        "ovtr:id":"55ab12ae-85df-4694-9485-64a44b022766"
     },
     "wof:country":"GR",
     "wof:geomhash":"cab87370f169630647815295c4d0fe45",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343891821,
-    "wof:lastmodified":1566640729,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mistros",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

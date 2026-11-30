@@ -18,6 +18,12 @@
     "lbl:longitude":21.2575,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8520397390445: \"1df42001-49a0-4509-ba60-44c595b97c07\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":255443,
+        "ovtr:id":"1df42001-49a0-4509-ba60-44c595b97c07",
         "qs_pg:id":546514
     },
     "wof:country":"GR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1126024851,
-    "wof:lastmodified":1566641679,
+    "wof:lastmodified":1796066469,
     "wof:name":"P\u00e9tra",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

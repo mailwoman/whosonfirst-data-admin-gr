@@ -29,6 +29,12 @@
     "lbl:bbox":"23.80115,38.64412,23.84115,38.68412",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8788971431794: \"6dbd169b-a481-4085-ba8b-e4a760a104b2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262035
+        "gn:id":262035,
+        "ovtr:id":"6dbd169b-a481-4085-ba8b-e4a760a104b2"
     },
     "wof:country":"GR",
     "wof:geomhash":"dc2e17fdc6f1cab4aeccbf2e88130eed",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1292940313,
-    "wof:lastmodified":1566640819,
+    "wof:lastmodified":1796066469,
     "wof:name":"Glifadha",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

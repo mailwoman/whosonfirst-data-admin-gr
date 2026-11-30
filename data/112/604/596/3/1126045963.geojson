@@ -18,6 +18,12 @@
     "lbl:longitude":22.67722,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8001138376125: \"d4ba73d5-c1cf-4acf-ab4f-2f885db61502\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -54,6 +60,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":734945,
+        "ovtr:id":"d4ba73d5-c1cf-4acf-ab4f-2f885db61502",
         "qs_pg:id":552869
     },
     "wof:country":"GR",
@@ -68,7 +75,7 @@
         }
     ],
     "wof:id":1126045963,
-    "wof:lastmodified":1566641737,
+    "wof:lastmodified":1796066469,
     "wof:name":"N\u00e9on Sir\u00e1kion",
     "wof:parent_id":85684637,
     "wof:placetype":"locality",

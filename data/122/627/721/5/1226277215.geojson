@@ -29,6 +29,12 @@
     "lbl:bbox":"24.14344,38.50514,24.18344,38.54514",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8258101240757: \"87e1b5ed-aeb5-4250-b508-7537fe0aeb29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256320
+        "gn:id":256320,
+        "ovtr:id":"87e1b5ed-aeb5-4250-b508-7537fe0aeb29"
     },
     "wof:country":"GR",
     "wof:geomhash":"ae55436bb991170d6e1c560dd547bc02",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1226277215,
-    "wof:lastmodified":1566642398,
+    "wof:lastmodified":1796066469,
     "wof:name":"Okhthonia",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

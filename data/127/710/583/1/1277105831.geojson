@@ -29,6 +29,12 @@
     "lbl:bbox":"24.7413,35.30409,24.7813,35.34409",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8858977071732: \"dea5e09f-4015-4070-b6c4-d19052358e19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":263845
+        "gn:id":263845,
+        "ovtr:id":"dea5e09f-4015-4070-b6c4-d19052358e19"
     },
     "wof:country":"GR",
     "wof:geomhash":"87875605873f1f1b7ec2ac0d6703fe9b",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1277105831,
-    "wof:lastmodified":1566641039,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayios Mamas",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

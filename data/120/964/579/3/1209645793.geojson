@@ -28,6 +28,12 @@
     "lbl:bbox":"23.57598,38.36811,23.61598,38.40811",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8420659437888: \"9c2939a6-2bad-420b-8b06-9c7fade4ba0d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -63,7 +69,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261364
+        "gn:id":261364,
+        "ovtr:id":"9c2939a6-2bad-420b-8b06-9c7fade4ba0d"
     },
     "wof:country":"GR",
     "wof:geomhash":"80a7f7a44f5ed520737a0d821d866134",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1209645793,
-    "wof:lastmodified":1566641062,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalochori - Panteichi",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

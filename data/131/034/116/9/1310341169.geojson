@@ -29,6 +29,12 @@
     "lbl:bbox":"25.08633,35.26136,25.12633,35.30136",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8454096401478: \"7b052f27-02ab-40f0-961a-4e6948ca3ec1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262338
+        "gn:id":262338,
+        "ovtr:id":"7b052f27-02ab-40f0-961a-4e6948ca3ec1"
     },
     "wof:country":"GR",
     "wof:geomhash":"fdc85036031348cf37a2ac1957b730b7",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310341169,
-    "wof:lastmodified":1566641340,
+    "wof:lastmodified":1796066469,
     "wof:name":"Foinikia",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

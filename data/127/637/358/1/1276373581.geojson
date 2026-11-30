@@ -28,6 +28,12 @@
     "lbl:bbox":"22.30303,38.082,22.34303,38.122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8564980327160: \"c8adb837-ca51-4704-8b7d-ff6adc88aecb\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252013
+        "gn:id":252013,
+        "ovtr:id":"c8adb837-ca51-4704-8b7d-ff6adc88aecb"
     },
     "wof:country":"GR",
     "wof:geomhash":"6c49b39d842d40f6cb1e3c624b6a2699",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1276373581,
-    "wof:lastmodified":1566641024,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chrysanthio",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

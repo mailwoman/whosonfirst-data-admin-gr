@@ -28,6 +28,12 @@
     "lbl:bbox":"21.85245,38.37519,21.89245,38.41519",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8953965585442: \"eafba653-2ad1-40d7-b90f-537715fafc0a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257883
+        "gn:id":257883,
+        "ovtr:id":"eafba653-2ad1-40d7-b90f-537715fafc0a"
     },
     "wof:country":"GR",
     "wof:geomhash":"9ac3e7d467e2e373b99a9996314211e0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343692117,
-    "wof:lastmodified":1566640682,
+    "wof:lastmodified":1796066469,
     "wof:name":"Malamata",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

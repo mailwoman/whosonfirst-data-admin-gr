@@ -29,6 +29,12 @@
     "lbl:bbox":"21.57717,40.53737,21.61717,40.57737",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8683577343970: \"88f3f5be-480b-4099-b5a3-01e240ba825a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -188,7 +194,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":736209
+        "gn:id":736209,
+        "ovtr:id":"88f3f5be-480b-4099-b5a3-01e240ba825a"
     },
     "wof:country":"GR",
     "wof:geomhash":"d5032dec47ddfc840dfbf81ace2415a5",
@@ -201,7 +208,7 @@
         }
     ],
     "wof:id":1193168185,
-    "wof:lastmodified":1566641186,
+    "wof:lastmodified":1796066469,
     "wof:name":"Galatia",
     "wof:parent_id":85684627,
     "wof:placetype":"locality",

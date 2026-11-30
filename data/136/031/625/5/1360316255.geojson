@@ -28,6 +28,12 @@
     "lbl:bbox":"23.57561,35.32377,23.61561,35.36377",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8862888777903: \"231a46bd-9e20-4fb8-a09f-94b0569b72a3\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252377
+        "gn:id":252377,
+        "ovtr:id":"231a46bd-9e20-4fb8-a09f-94b0569b72a3"
     },
     "wof:country":"GR",
     "wof:geomhash":"f036817221f76789e9a0f9b7ed09ff64",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360316255,
-    "wof:lastmodified":1566641370,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tzitzifia",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

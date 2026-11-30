@@ -28,6 +28,12 @@
     "lbl:bbox":"22.17897,38.84427,22.21897,38.88427",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8374456732721: \"6c4067d1-8e13-48dc-b6a6-587f98866743\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":258368
+        "gn:id":258368,
+        "ovtr:id":"6c4067d1-8e13-48dc-b6a6-587f98866743"
     },
     "wof:country":"GR",
     "wof:geomhash":"8c09e739b651ee8ec0088bf4b78e1357",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327061509,
-    "wof:lastmodified":1566640452,
+    "wof:lastmodified":1796066469,
     "wof:name":"Likhnon",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

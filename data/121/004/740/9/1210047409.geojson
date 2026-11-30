@@ -29,6 +29,12 @@
     "lbl:bbox":"20.37861,39.41778,20.41861,39.45778",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8866771278924: \"2bcb9f18-c7e9-4a3c-8987-c72c18e9e2d9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":251946
+        "gn:id":251946,
+        "ovtr:id":"2bcb9f18-c7e9-4a3c-8987-c72c18e9e2d9"
     },
     "wof:country":"GR",
     "wof:geomhash":"1bdf2f5d5b8c32b8772c2abd6976eb72",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1210047409,
-    "wof:lastmodified":1566641166,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agios Panteleimonas",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

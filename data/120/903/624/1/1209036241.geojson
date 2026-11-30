@@ -28,6 +28,12 @@
     "lbl:bbox":"26.13124,35.17112,26.17124,35.21112",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8814118868848: \"5da54677-8241-42be-b425-8074f518f88e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264261
+        "gn:id":264261,
+        "ovtr:id":"5da54677-8241-42be-b425-8074f518f88e"
     },
     "wof:country":"GR",
     "wof:geomhash":"5a37b7e9a9636eb443403cf2d8a77562",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1209036241,
-    "wof:lastmodified":1566641120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayia Fotia",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

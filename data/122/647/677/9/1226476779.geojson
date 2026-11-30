@@ -28,6 +28,12 @@
     "lbl:bbox":"23.71609,38.60028,23.75609,38.64028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8020166360717: \"663befad-a257-4d42-b8d7-611899f662a9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264355
+        "gn:id":264355,
+        "ovtr:id":"663befad-a257-4d42-b8d7-611899f662a9"
     },
     "wof:country":"GR",
     "wof:geomhash":"23262fb1f8b3866a2a471e19986084c7",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226476779,
-    "wof:lastmodified":1566642464,
+    "wof:lastmodified":1796066469,
     "wof:name":"Attali",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

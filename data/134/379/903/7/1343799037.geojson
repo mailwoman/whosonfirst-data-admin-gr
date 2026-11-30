@@ -27,6 +27,12 @@
     "lbl:bbox":"21.29124,37.85431,21.33124,37.89431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890756113322: \"9648a9b2-d357-4776-8d11-2bddda8e0a10\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264209
+        "gn:id":264209,
+        "ovtr:id":"9648a9b2-d357-4776-8d11-2bddda8e0a10"
     },
     "wof:country":"GR",
     "wof:geomhash":"ed4870fdf30ad87b85d755ec2420cf11",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1343799037,
-    "wof:lastmodified":1566640644,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayia Mavra",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

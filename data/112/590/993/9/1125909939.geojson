@@ -18,6 +18,12 @@
     "lbl:longitude":20.83896,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8097149909598: \"f9f051d9-9619-4ced-ae5a-9299c3295e19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -56,6 +62,7 @@
     "wof:concordances":{
         "gn:id":254939,
         "gp:id":960378,
+        "ovtr:id":"f9f051d9-9619-4ced-ae5a-9299c3295e19",
         "qs_pg:id":1128107
     },
     "wof:country":"GR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1125909939,
-    "wof:lastmodified":1566641896,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pogonia",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"21.30652,37.87639,21.34652,37.91639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8327843337146: \"3bbdfe88-fee9-401c-9d08-7f50982df9ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -37,7 +43,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257672
+        "gn:id":257672,
+        "ovtr:id":"3bbdfe88-fee9-401c-9d08-7f50982df9ad"
     },
     "wof:country":"GR",
     "wof:geomhash":"fa59febc3f37152a053432422d8498c1",
@@ -50,7 +57,7 @@
         }
     ],
     "wof:id":1344193829,
-    "wof:lastmodified":1566640698,
+    "wof:lastmodified":1796066469,
     "wof:name":"Markopoulon",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

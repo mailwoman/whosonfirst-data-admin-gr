@@ -18,6 +18,12 @@
     "lbl:longitude":20.70611,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8861243786197: \"a020e743-c3a0-4c5c-ba49-3dad618727ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -63,6 +69,7 @@
     "wof:concordances":{
         "gn:id":265362,
         "gp:id":945269,
+        "ovtr:id":"a020e743-c3a0-4c5c-ba49-3dad618727ab",
         "qs_pg:id":1283654
     },
     "wof:country":"GR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1125941509,
-    "wof:lastmodified":1566641594,
+    "wof:lastmodified":1796066469,
     "wof:name":"Alepokhorion",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

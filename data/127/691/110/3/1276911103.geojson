@@ -28,6 +28,12 @@
     "lbl:bbox":"23.8814,38.14331,23.9214,38.18331",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8400361851216: \"85cabff7-b936-4888-b256-bcf4d7c4011b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9036791
+        "gn:id":9036791,
+        "ovtr:id":"85cabff7-b936-4888-b256-bcf4d7c4011b"
     },
     "wof:country":"GR",
     "wof:geomhash":"6b85d5acdbaeec520d2377fcad9a1289",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276911103,
-    "wof:lastmodified":1566641030,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limni Marathonos",
     "wof:parent_id":85684697,
     "wof:placetype":"locality",

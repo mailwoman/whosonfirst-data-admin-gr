@@ -29,6 +29,12 @@
     "lbl:bbox":"24.72945,35.30437,24.76945,35.34437",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8808572570589: \"212a1f4c-e84f-4943-ae94-04f92ce60846\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264349
+        "gn:id":264349,
+        "ovtr:id":"212a1f4c-e84f-4943-ae94-04f92ce60846"
     },
     "wof:country":"GR",
     "wof:geomhash":"156faf7b5aa57cc47c57d15b0a04350c",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1326866375,
-    "wof:lastmodified":1566640487,
+    "wof:lastmodified":1796066469,
     "wof:name":"Avdhellas",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

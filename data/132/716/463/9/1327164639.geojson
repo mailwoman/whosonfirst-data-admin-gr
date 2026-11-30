@@ -29,6 +29,12 @@
     "lbl:bbox":"24.0101,38.49579,24.0501,38.53579",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8879721849985: \"e0b39cc0-dfb8-46c2-8dc8-f0634909108d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":258850
+        "gn:id":258850,
+        "ovtr:id":"e0b39cc0-dfb8-46c2-8dc8-f0634909108d"
     },
     "wof:country":"GR",
     "wof:geomhash":"5dac4daa3cb37480ee48ab14eb5be106",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1327164639,
-    "wof:lastmodified":1566640583,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kremastos",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"21.93223,37.54673,21.97223,37.58673",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8987428825047: \"d52362ac-f5bd-4233-b2a2-f147f895d9ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":254279,
+        "ovtr:id":"d52362ac-f5bd-4233-b2a2-f147f895d9ac",
         "wk:page":"Rizospilia"
     },
     "wof:country":"GR",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209348169,
-    "wof:lastmodified":1566641136,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rizospilia",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

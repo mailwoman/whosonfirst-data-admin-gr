@@ -28,6 +28,12 @@
     "lbl:bbox":"21.58075,38.57269,21.62075,38.61269",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8722702548652: \"e7892033-73bf-4dc0-8456-4f1d2b98dd6b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255548
+        "gn:id":255548,
+        "ovtr:id":"e7892033-73bf-4dc0-8456-4f1d2b98dd6b"
     },
     "wof:country":"GR",
     "wof:geomhash":"6c372c52776fa03e005f6ac6f9a4fe04",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259814529,
-    "wof:lastmodified":1566642367,
+    "wof:lastmodified":1796066469,
     "wof:name":"Perevos",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

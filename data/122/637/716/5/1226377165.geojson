@@ -28,6 +28,12 @@
     "lbl:bbox":"24.29433,38.13358,24.33433,38.17358",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8150194226982: \"d7d504b4-a141-4b5d-b683-57c204011630\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":252273
+        "gn:id":252273,
+        "ovtr:id":"d7d504b4-a141-4b5d-b683-57c204011630"
     },
     "wof:country":"GR",
     "wof:geomhash":"5d1299b72dfea60e0815461b2cc37bb1",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1226377165,
-    "wof:lastmodified":1566642491,
+    "wof:lastmodified":1796066469,
     "wof:name":"Varelaioi",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

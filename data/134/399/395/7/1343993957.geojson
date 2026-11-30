@@ -29,6 +29,12 @@
     "lbl:bbox":"24.05795,38.56266,24.09795,38.60266",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8539464686741: \"b858bd4c-e9a5-4f6f-8d93-a471695d3b50\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264893
+        "gn:id":264893,
+        "ovtr:id":"b858bd4c-e9a5-4f6f-8d93-a471695d3b50"
     },
     "wof:country":"GR",
     "wof:geomhash":"20b583fa84e90bff4ba166a8d36c3b32",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1343993957,
-    "wof:lastmodified":1566640619,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ano Kourounion",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

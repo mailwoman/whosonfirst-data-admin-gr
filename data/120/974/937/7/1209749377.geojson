@@ -28,6 +28,12 @@
     "lbl:bbox":"25.01842,35.23014,25.05842,35.27014",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8658247246250: \"55ae0486-8616-4a1d-a1d7-f9ad4c283268\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255403
+        "gn:id":255403,
+        "ovtr:id":"55ae0486-8616-4a1d-a1d7-f9ad4c283268"
     },
     "wof:country":"GR",
     "wof:geomhash":"9a27cbee2bc82dc4f88f449cd16ee105",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209749377,
-    "wof:lastmodified":1566641143,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petrokefalon",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

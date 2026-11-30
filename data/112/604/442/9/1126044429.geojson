@@ -18,6 +18,12 @@
     "lbl:longitude":20.51389,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8138488034060: \"a4d530e5-2254-41d4-acb3-b8721a057615\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":445350,
+        "ovtr:id":"a4d530e5-2254-41d4-acb3-b8721a057615",
         "qs_pg:id":548402
     },
     "wof:country":"GR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1126044429,
-    "wof:lastmodified":1566641746,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00c1gios Ge\u00f3rgios",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

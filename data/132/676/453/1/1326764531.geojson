@@ -28,6 +28,12 @@
     "lbl:bbox":"23.66828,39.13625,23.70828,39.17625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584758375726: \"c7e00fc1-0671-4d32-bc33-212b01a654c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261308
+        "gn:id":261308,
+        "ovtr:id":"c7e00fc1-0671-4d32-bc33-212b01a654c5"
     },
     "wof:country":"GR",
     "wof:geomhash":"9f547dea31e3b13e02609e51c036daa1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326764531,
-    "wof:lastmodified":1566640545,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kaloyiros",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"24.19408,35.22128,24.23408,35.26128",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8350779833658: \"e2f2af84-a991-4d4b-ad0c-9cbed742b909\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264505
+        "gn:id":264505,
+        "ovtr:id":"e2f2af84-a991-4d4b-ad0c-9cbed742b909"
     },
     "wof:country":"GR",
     "wof:geomhash":"0aeff48def7b25fb0fbec4bcb99c481b",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1277019983,
-    "wof:lastmodified":1566640928,
+    "wof:lastmodified":1796066469,
     "wof:name":"Asfendos",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

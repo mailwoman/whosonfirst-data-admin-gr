@@ -28,6 +28,12 @@
     "lbl:bbox":"26.37922,41.25191,26.41922,41.29191",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8974020640381: \"5790eee2-2c6b-48b7-bcae-17e97aae09f9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":735707
+        "gn:id":735707,
+        "ovtr:id":"5790eee2-2c6b-48b7-bcae-17e97aae09f9"
     },
     "wof:country":"GR",
     "wof:geomhash":"72ca30524f37458573ceb9cd5a8a54c4",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1327365125,
-    "wof:lastmodified":1566640479,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kissari",
     "wof:parent_id":85684701,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"24.03898,38.59657,24.07898,38.63657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8265615699625: \"3797080d-b633-4a86-9005-3a16f0c5a0ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265043
+        "gn:id":265043,
+        "ovtr:id":"3797080d-b633-4a86-9005-3a16f0c5a0ad"
     },
     "wof:country":"GR",
     "wof:geomhash":"f256f444e8106b72bd994e5b5c776763",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1309834699,
-    "wof:lastmodified":1566641556,
+    "wof:lastmodified":1796066469,
     "wof:name":"Andronianoi",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

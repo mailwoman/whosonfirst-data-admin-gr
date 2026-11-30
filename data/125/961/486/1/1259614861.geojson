@@ -28,6 +28,12 @@
     "lbl:bbox":"26.19667,41.13,26.23667,41.17",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206818140544: \"cd819806-0fdb-4909-983b-29fbb3460485\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":734007
+        "gn:id":734007,
+        "ovtr:id":"cd819806-0fdb-4909-983b-29fbb3460485"
     },
     "wof:country":"GR",
     "wof:geomhash":"0a08f979ce4d1f0e88fde14abc828ca2",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259614861,
-    "wof:lastmodified":1566642348,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tris Miloi",
     "wof:parent_id":85684701,
     "wof:placetype":"locality",

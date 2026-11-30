@@ -28,6 +28,12 @@
     "lbl:bbox":"25.01638,35.12476,25.05638,35.16476",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8912467126234: \"0f48615c-3e4e-4a3c-ac8e-60d3fa80083a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":263715
+        "gn:id":263715,
+        "ovtr:id":"0f48615c-3e4e-4a3c-ac8e-60d3fa80083a"
     },
     "wof:country":"GR",
     "wof:geomhash":"f57bba15c07e0c7ed6bdd423c3052720",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326864243,
-    "wof:lastmodified":1566640481,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ayios Thomas",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

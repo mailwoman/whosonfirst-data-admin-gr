@@ -28,6 +28,12 @@
     "lbl:bbox":"24.03298,37.66148,24.07298,37.70148",
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8584573329996: \"16422de6-6475-4cc5-bd88-6425169b552b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9036755
+        "gn:id":9036755,
+        "ovtr:id":"16422de6-6475-4cc5-bd88-6425169b552b"
     },
     "wof:country":"GR",
     "wof:geomhash":"edf220f42e9552844f64b0bc3c30a688",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1309936373,
-    "wof:lastmodified":1566641570,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Poseidonia",
     "wof:parent_id":85684697,
     "wof:placetype":"locality",

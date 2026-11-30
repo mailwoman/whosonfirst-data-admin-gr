@@ -28,6 +28,12 @@
     "lbl:bbox":"23.40345,39.12544,23.44345,39.16544",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8156538538164: \"7832cc6d-9126-4838-903c-76bf8eb6fb84\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":7838954
+        "gn:id":7838954,
+        "ovtr:id":"7832cc6d-9126-4838-903c-76bf8eb6fb84"
     },
     "wof:country":"GR",
     "wof:geomhash":"bda523bebae69ebc1b4375db983acf6a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243491189,
-    "wof:lastmodified":1566642233,
+    "wof:lastmodified":1796066469,
     "wof:name":"Troulos",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

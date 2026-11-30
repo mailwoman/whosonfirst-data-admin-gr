@@ -29,6 +29,12 @@
     "lbl:bbox":"22.0513,37.76763,22.0913,37.80763",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8192823638631: \"52a1c17c-965d-45cd-8314-416471fb933e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260597
+        "gn:id":260597,
+        "ovtr:id":"52a1c17c-965d-45cd-8314-416471fb933e"
     },
     "wof:country":"GR",
     "wof:geomhash":"4adee1bc49521286f62f101698dcebe3",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1293917565,
-    "wof:lastmodified":1566640794,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Kalivia",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

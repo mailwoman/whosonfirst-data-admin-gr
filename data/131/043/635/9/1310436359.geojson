@@ -28,6 +28,12 @@
     "lbl:bbox":"20.99814,38.79431,21.03814,38.83431",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8022789999484: \"0569ea1c-9dd3-4b67-bd03-706a2e825234\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":251720
+        "gn:id":251720,
+        "ovtr:id":"0569ea1c-9dd3-4b67-bd03-706a2e825234"
     },
     "wof:country":"GR",
     "wof:geomhash":"b63af41deb659962a8178f36ea1d3949",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310436359,
-    "wof:lastmodified":1566641316,
+    "wof:lastmodified":1796066469,
     "wof:name":"Voustri",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

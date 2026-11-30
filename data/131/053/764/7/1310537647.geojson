@@ -28,6 +28,12 @@
     "lbl:bbox":"21.93583,38.49604,21.97583,38.53604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8172142882911: \"484ca0f7-a455-470d-abf0-36188f0c0413\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":259848
+        "gn:id":259848,
+        "ovtr:id":"484ca0f7-a455-470d-abf0-36188f0c0413"
     },
     "wof:country":"GR",
     "wof:geomhash":"53e0d24350c1b05a2229bfb797d1793e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310537647,
-    "wof:lastmodified":1566641283,
+    "wof:lastmodified":1796066469,
     "wof:name":"Khrisovon",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

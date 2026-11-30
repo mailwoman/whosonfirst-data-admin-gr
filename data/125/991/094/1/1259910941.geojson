@@ -28,6 +28,12 @@
     "lbl:bbox":"22.6331,36.88601,22.6731,36.92601",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8621638552069: \"a3c9c76e-556c-4a83-96b0-99102a4688bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261892
+        "gn:id":261892,
+        "ovtr:id":"a3c9c76e-556c-4a83-96b0-99102a4688bc"
     },
     "wof:country":"GR",
     "wof:geomhash":"c7aa5b9541ecef73b17b252b0c2e68f1",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1259910941,
-    "wof:lastmodified":1566642311,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ampelochori",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

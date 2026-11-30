@@ -29,6 +29,12 @@
     "lbl:bbox":"21.35661,38.50631,21.39661,38.54631",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8724408096150: \"120813c6-4ee1-47e5-910e-2d66ff7add82\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":251325
+        "gn:id":251325,
+        "ovtr:id":"120813c6-4ee1-47e5-910e-2d66ff7add82"
     },
     "wof:country":"GR",
     "wof:geomhash":"ec3805a37340186bd06f4e805a42f823",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310634797,
-    "wof:lastmodified":1566641299,
+    "wof:lastmodified":1796066469,
     "wof:name":"Yiatsaiika",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

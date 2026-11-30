@@ -28,6 +28,12 @@
     "lbl:bbox":"23.57443,38.60897,23.61443,38.64897",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8708274736320: \"c39def11-553a-42fe-91bd-5536c125fa49\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":259773
+        "gn:id":259773,
+        "ovtr:id":"c39def11-553a-42fe-91bd-5536c125fa49"
     },
     "wof:country":"GR",
     "wof:geomhash":"419d9a51c1462831b8976c4d1c7e9c94",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344087863,
-    "wof:lastmodified":1566640629,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kiparission",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

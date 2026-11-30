@@ -28,6 +28,12 @@
     "lbl:bbox":"21.12994,39.33825,21.16994,39.37825",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8555050632023: \"6bee7b31-140b-4196-a427-e3862960fa88\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445209
+        "gn:id":445209,
+        "ovtr:id":"6bee7b31-140b-4196-a427-e3862960fa88"
     },
     "wof:country":"GR",
     "wof:geomhash":"2b7a77e1f3dd30a92d344087d350171a",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209351361,
-    "wof:lastmodified":1566641117,
+    "wof:lastmodified":1796066469,
     "wof:name":"Giannitsi",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"22.05703,39.67028,22.09703,39.71028",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8317839210603: \"6350ac04-dd9f-4e6c-ab92-93537152e335\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257456
+        "gn:id":257456,
+        "ovtr:id":"6350ac04-dd9f-4e6c-ab92-93537152e335"
     },
     "wof:country":"GR",
     "wof:geomhash":"320214a31f34082cb47c6ce960e1b0b0",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1277016429,
-    "wof:lastmodified":1566640930,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mega Eleftherochori",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

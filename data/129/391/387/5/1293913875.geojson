@@ -29,6 +29,12 @@
     "lbl:bbox":"23.94033,38.45586,23.98033,38.49586",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067511049447: \"34258437-1be7-45b3-a48f-b82070f113e8\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255716
+        "gn:id":255716,
+        "ovtr:id":"34258437-1be7-45b3-a48f-b82070f113e8"
     },
     "wof:country":"GR",
     "wof:geomhash":"98f159af0ef02daf433f3aae754d359e",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293913875,
-    "wof:lastmodified":1566640798,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parthenion",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

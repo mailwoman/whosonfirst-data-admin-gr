@@ -18,6 +18,12 @@
     "lbl:longitude":21.10111,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8986009516939: \"79dedcab-b5bf-4893-8bcf-6684dd0e555b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":251368,
+        "ovtr:id":"79dedcab-b5bf-4893-8bcf-6684dd0e555b",
         "qs_pg:id":546380
     },
     "wof:country":"GR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1125826165,
-    "wof:lastmodified":1566642008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Gerovr\u00fdsi",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

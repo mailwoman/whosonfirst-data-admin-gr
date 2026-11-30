@@ -28,6 +28,12 @@
     "lbl:bbox":"21.97031,37.29797,22.01031,37.33797",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8027409342797: \"b880c12d-88d6-47d6-b9e7-b8664cdc6e20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260910
+        "gn:id":260910,
+        "ovtr:id":"b880c12d-88d6-47d6-b9e7-b8664cdc6e20"
     },
     "wof:country":"GR",
     "wof:geomhash":"5249fd709adff3ee2af83ad06b95fd88",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310538281,
-    "wof:lastmodified":1566641286,
+    "wof:lastmodified":1796066469,
     "wof:name":"Karnasi",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

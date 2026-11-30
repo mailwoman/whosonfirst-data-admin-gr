@@ -18,6 +18,12 @@
     "lbl:longitude":21.00139,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8534325867110: \"1c567600-161a-4802-8fc3-11e220c1bce4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":262890,
+        "ovtr:id":"1c567600-161a-4802-8fc3-11e220c1bce4",
         "qs_pg:id":546837
     },
     "wof:country":"GR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1125780621,
-    "wof:lastmodified":1566642076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Dry\u00f3n",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

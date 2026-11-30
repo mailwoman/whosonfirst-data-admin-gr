@@ -18,6 +18,12 @@
     "lbl:longitude":21.51444,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8545462175865: \"c273e489-ab45-43d0-909a-fcdb4341be23\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":260513,
+        "ovtr:id":"c273e489-ab45-43d0-909a-fcdb4341be23",
         "qs_pg:id":546738
     },
     "wof:country":"GR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1125826369,
-    "wof:lastmodified":1566642024,
+    "wof:lastmodified":1796066469,
     "wof:name":"K\u00e1to Palaiokary\u00e1",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":20.55972,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8566806452548: \"270187ce-3797-4865-888e-36a80712ba58\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -63,6 +69,7 @@
     "wof:concordances":{
         "gn:id":257800,
         "gp:id":956119,
+        "ovtr:id":"270187ce-3797-4865-888e-36a80712ba58",
         "qs_pg:id":1284599
     },
     "wof:country":"GR",
@@ -77,7 +84,7 @@
         }
     ],
     "wof:id":1125943207,
-    "wof:lastmodified":1566641615,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mandrotopos",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

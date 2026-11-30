@@ -29,6 +29,12 @@
     "lbl:bbox":"24.22811,35.3722,24.26811,35.4122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8784007782209: \"6e3dc808-d2f7-4aa8-8a92-9b2d166b7891\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":258342
+        "gn:id":258342,
+        "ovtr:id":"6e3dc808-d2f7-4aa8-8a92-9b2d166b7891"
     },
     "wof:country":"GR",
     "wof:geomhash":"44888fd38b908192fce8d7d25990bdab",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310435799,
-    "wof:lastmodified":1566641323,
+    "wof:lastmodified":1796066469,
     "wof:name":"Likotinarea",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

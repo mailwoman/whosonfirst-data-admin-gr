@@ -29,6 +29,12 @@
     "lbl:bbox":"24.04592,38.61122,24.08592,38.65122",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8874875265723: \"53e5cf56-3775-428d-a5a4-95c26034bea4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257867
+        "gn:id":257867,
+        "ovtr:id":"53e5cf56-3775-428d-a5a4-95c26034bea4"
     },
     "wof:country":"GR",
     "wof:geomhash":"ddfe85f0ebef7b321608a4498100309c",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209349081,
-    "wof:lastmodified":1566641135,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maletianoi",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":21.385,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8746086751411: \"c61973fb-0e34-4abd-840d-79932da71dbc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":254703,
+        "ovtr:id":"c61973fb-0e34-4abd-840d-79932da71dbc",
         "qs_pg:id":546483
     },
     "wof:country":"GR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1126041551,
-    "wof:lastmodified":1566641736,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pratovo\u00fanion",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

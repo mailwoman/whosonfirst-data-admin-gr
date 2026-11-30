@@ -28,6 +28,12 @@
     "lbl:bbox":"21.5446,38.44344,21.5846,38.48344",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8382614968178: \"0d21e9aa-b0a8-4b1f-aebc-03c3229d1a54\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":254807
+        "gn:id":254807,
+        "ovtr:id":"0d21e9aa-b0a8-4b1f-aebc-03c3229d1a54"
     },
     "wof:country":"GR",
     "wof:geomhash":"3bdee2bba246acea552bdb36e5c0c64b",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1259520395,
-    "wof:lastmodified":1566642315,
+    "wof:lastmodified":1796066469,
     "wof:name":"Potamoula Mesolongiou",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

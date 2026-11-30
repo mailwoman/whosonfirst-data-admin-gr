@@ -28,6 +28,12 @@
     "lbl:bbox":"21.32267,37.97311,21.36267,38.01311",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8591480295003: \"2cdc8949-0d10-4419-a313-f511d04605df\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257479
+        "gn:id":257479,
+        "ovtr:id":"2cdc8949-0d10-4419-a313-f511d04605df"
     },
     "wof:country":"GR",
     "wof:geomhash":"08bc210f0ccac503172f4637af873143",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1326458881,
-    "wof:lastmodified":1566640490,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zisimopoulaiika",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

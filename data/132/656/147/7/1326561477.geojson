@@ -28,6 +28,12 @@
     "lbl:bbox":"21.83169,38.46653,21.87169,38.50653",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8223870442480: \"1715cc56-c501-4334-ad6e-f4711a41b78d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":258668
+        "gn:id":258668,
+        "ovtr:id":"1715cc56-c501-4334-ad6e-f4711a41b78d"
     },
     "wof:country":"GR",
     "wof:geomhash":"958d8b06eb32a0c2ab9579c83f3ea638",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1326561477,
-    "wof:lastmodified":1566640507,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lakkomantaiika",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

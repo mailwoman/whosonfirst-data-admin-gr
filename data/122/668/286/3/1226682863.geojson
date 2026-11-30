@@ -28,6 +28,12 @@
     "lbl:bbox":"24.06955,38.59596,24.10955,38.63596",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8738152615112: \"d98ea8ab-dc36-4dc8-a6b1-46a3f8e21845\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261508
+        "gn:id":261508,
+        "ovtr:id":"d98ea8ab-dc36-4dc8-a6b1-46a3f8e21845"
     },
     "wof:country":"GR",
     "wof:geomhash":"68fe606d824d1da59ae267cb075b26cd",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226682863,
-    "wof:lastmodified":1566642409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kalimerianoi",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

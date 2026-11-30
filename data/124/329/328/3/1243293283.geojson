@@ -29,6 +29,12 @@
     "lbl:bbox":"21.88627,37.61774,21.92627,37.65774",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8714417801555: \"0fc3018d-17a0-4dd8-a1c0-f403724985ab\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":255729,
+        "ovtr:id":"0fc3018d-17a0-4dd8-a1c0-f403724985ab",
         "wk:page":"Parnassos_%28municipality%29"
     },
     "wof:country":"GR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1243293283,
-    "wof:lastmodified":1566642289,
+    "wof:lastmodified":1796066469,
     "wof:name":"Parnassos",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

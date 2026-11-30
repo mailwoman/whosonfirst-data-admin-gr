@@ -28,6 +28,12 @@
     "lbl:bbox":"23.89641,35.39972,23.93641,35.43972",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600341440511: \"0e1769ce-64cb-46d4-b32f-359e4ae060b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":8521887
+        "gn:id":8521887,
+        "ovtr:id":"0e1769ce-64cb-46d4-b32f-359e4ae060b4"
     },
     "wof:country":"GR",
     "wof:geomhash":"339c52c1f72895399bcbed26db8cf129",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209945363,
-    "wof:lastmodified":1566641132,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chliaro",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

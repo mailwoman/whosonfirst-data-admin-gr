@@ -28,6 +28,12 @@
     "lbl:bbox":"22.05982,37.75407,22.09982,37.79407",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757494628257: \"634a732d-c33c-46c1-ab8f-eea78fac2869\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264925
+        "gn:id":264925,
+        "ovtr:id":"634a732d-c33c-46c1-ab8f-eea78fac2869"
     },
     "wof:country":"GR",
     "wof:geomhash":"18a3bbb97b6170e458c6bf73d9907e61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276801003,
-    "wof:lastmodified":1566640956,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ano Kalivia",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

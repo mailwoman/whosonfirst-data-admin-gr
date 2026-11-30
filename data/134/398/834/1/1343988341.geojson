@@ -28,6 +28,12 @@
     "lbl:bbox":"21.07792,39.35336,21.11792,39.39336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8012432647178: \"106625d0-5ce7-4d17-81b1-7eb8986e74da\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256786
+        "gn:id":256786,
+        "ovtr:id":"106625d0-5ce7-4d17-81b1-7eb8986e74da"
     },
     "wof:country":"GR",
     "wof:geomhash":"e4bd3f65c580ede2e096ed8de075a047",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343988341,
-    "wof:lastmodified":1566640599,
+    "wof:lastmodified":1796066469,
     "wof:name":"Moni Evangelistrias",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

@@ -29,6 +29,12 @@
     "lbl:bbox":"23.74484,38.66742,23.78484,38.70742",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203693742798: \"01819286-c889-4df2-804c-43fe53b192c9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -72,7 +78,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256421
+        "gn:id":256421,
+        "ovtr:id":"01819286-c889-4df2-804c-43fe53b192c9"
     },
     "wof:country":"GR",
     "wof:geomhash":"807f0b6d94b8d98013e364d8df55071e",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1243485499,
-    "wof:lastmodified":1566642230,
+    "wof:lastmodified":1796066469,
     "wof:name":"Niki",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.7313,38.33869,21.7713,38.37869",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8208906453048: \"9f000937-6516-47f9-8313-66d406f1aad4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256830
+        "gn:id":256830,
+        "ovtr:id":"9f000937-6516-47f9-8313-66d406f1aad4"
     },
     "wof:country":"GR",
     "wof:geomhash":"4b1132c8fc737085bf7f2322709e637f",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293426359,
-    "wof:lastmodified":1566640902,
+    "wof:lastmodified":1796066469,
     "wof:name":"Molikrion",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

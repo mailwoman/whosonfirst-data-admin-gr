@@ -28,6 +28,12 @@
     "lbl:bbox":"21.46619,39.42414,21.50619,39.46414",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8843133533102: \"64a8d589-91f2-496f-a41c-cd8858ca4f2c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256016
+        "gn:id":256016,
+        "ovtr:id":"64a8d589-91f2-496f-a41c-cd8858ca4f2c"
     },
     "wof:country":"GR",
     "wof:geomhash":"ae0bb8fdb2ebfd58909d5da0d2f6fee1",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1260321347,
-    "wof:lastmodified":1566641241,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paliochori",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

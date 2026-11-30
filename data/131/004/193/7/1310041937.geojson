@@ -28,6 +28,12 @@
     "lbl:bbox":"21.40788,38.0543,21.44788,38.0943",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8403090971334: \"97c4a3b9-6e13-40d7-b8bb-606bf150ff04\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -50,7 +56,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264765
+        "gn:id":264765,
+        "ovtr:id":"97c4a3b9-6e13-40d7-b8bb-606bf150ff04"
     },
     "wof:country":"GR",
     "wof:geomhash":"51da15b7e29882e6efc11c5da3e7dd6c",
@@ -63,7 +70,7 @@
         }
     ],
     "wof:id":1310041937,
-    "wof:lastmodified":1566641332,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apideona",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

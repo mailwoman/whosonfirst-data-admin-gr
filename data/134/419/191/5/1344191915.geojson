@@ -28,6 +28,12 @@
     "lbl:bbox":"23.80547,38.55143,23.84547,38.59143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8824147400837: \"069f01bf-9b4f-4595-9c0c-3dd9dd792ff5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260476
+        "gn:id":260476,
+        "ovtr:id":"069f01bf-9b4f-4595-9c0c-3dd9dd792ff5"
     },
     "wof:country":"GR",
     "wof:geomhash":"bc0b429b3e96ce01da36321c0a733e31",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344191915,
-    "wof:lastmodified":1566640699,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Steni",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

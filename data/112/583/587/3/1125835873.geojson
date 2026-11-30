@@ -18,6 +18,12 @@
     "lbl:longitude":20.71833,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8174527959468: \"40092098-12d7-4071-b5d8-32376549d642\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":256256,
+        "ovtr:id":"40092098-12d7-4071-b5d8-32376549d642",
         "qs_pg:id":201950
     },
     "wof:country":"GR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1125835873,
-    "wof:lastmodified":1566642151,
+    "wof:lastmodified":1796066469,
     "wof:name":"Orop\u00f3s",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

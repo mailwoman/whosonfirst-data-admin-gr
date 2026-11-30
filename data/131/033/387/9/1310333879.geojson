@@ -28,6 +28,12 @@
     "lbl:bbox":"25.32789,35.20604,25.36789,35.24604",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8741338358502: \"529663e8-a1e3-483a-86a1-c5bdf1f98e19\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255145
+        "gn:id":255145,
+        "ovtr:id":"529663e8-a1e3-483a-86a1-c5bdf1f98e19"
     },
     "wof:country":"GR",
     "wof:geomhash":"203611762338b028ee7fea359c7840b4",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1310333879,
-    "wof:lastmodified":1566641352,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pigi",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

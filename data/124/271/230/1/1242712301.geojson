@@ -28,6 +28,12 @@
     "lbl:bbox":"24.19936,35.38262,24.23936,35.42262",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619280095907: \"fc14a496-430b-4024-b342-62d24f77fd93\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":258222
+        "gn:id":258222,
+        "ovtr:id":"fc14a496-430b-4024-b342-62d24f77fd93"
     },
     "wof:country":"GR",
     "wof:geomhash":"ada07b2b5b2786ba891ce8def2d068e9",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242712301,
-    "wof:lastmodified":1566642259,
+    "wof:lastmodified":1796066469,
     "wof:name":"Litsardha",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

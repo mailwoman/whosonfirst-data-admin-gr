@@ -18,6 +18,12 @@
     "lbl:longitude":20.41389,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8095580905589: \"7714a3e1-f3e0-4a48-96d7-e549b44219cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -56,6 +62,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":253267,
+        "ovtr:id":"7714a3e1-f3e0-4a48-96d7-e549b44219cc",
         "qs_pg:id":546427
     },
     "wof:country":"GR",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1126041325,
-    "wof:lastmodified":1566641700,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stavrodr\u00f3mion",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

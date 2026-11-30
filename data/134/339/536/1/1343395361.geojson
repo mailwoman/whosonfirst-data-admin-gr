@@ -28,6 +28,12 @@
     "lbl:bbox":"21.96322,38.02131,22.00322,38.06131",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8947030793552: \"f5dd342f-d4e8-405b-9714-8fc68cb85e29\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":258583
+        "gn:id":258583,
+        "ovtr:id":"f5dd342f-d4e8-405b-9714-8fc68cb85e29"
     },
     "wof:country":"GR",
     "wof:geomhash":"064cc984a362165e5c69e84efc58fc30",
@@ -60,7 +67,7 @@
         }
     ],
     "wof:id":1343395361,
-    "wof:lastmodified":1566640608,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lapata",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

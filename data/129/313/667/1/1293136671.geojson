@@ -28,6 +28,12 @@
     "lbl:bbox":"21.45056,38.7165,21.49056,38.7565",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8167349375899: \"8597584f-3b61-49b2-a9f0-63f6030d78c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256030
+        "gn:id":256030,
+        "ovtr:id":"8597584f-3b61-49b2-a9f0-63f6030d78c1"
     },
     "wof:country":"GR",
     "wof:geomhash":"bca1eefc48bf2b2d6f55907cdba4656c",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1293136671,
-    "wof:lastmodified":1566640855,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paliokaria Keraseas",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

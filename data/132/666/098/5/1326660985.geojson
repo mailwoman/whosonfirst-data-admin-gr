@@ -28,6 +28,12 @@
     "lbl:bbox":"25.321,35.10061,25.361,35.14061",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8177822363114: \"915df990-9cf1-4466-b926-7c98db1e5b20\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255935
+        "gn:id":255935,
+        "ovtr:id":"915df990-9cf1-4466-b926-7c98db1e5b20"
     },
     "wof:country":"GR",
     "wof:geomhash":"dffc6bdaedfc51eaebf549330792b84d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326660985,
-    "wof:lastmodified":1566640510,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panayia",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

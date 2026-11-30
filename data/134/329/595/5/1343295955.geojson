@@ -28,6 +28,12 @@
     "lbl:bbox":"24.51525,38.03492,24.55525,38.07492",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955259182930: \"6d5f880d-fa18-463a-855f-211bff994974\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265086
+        "gn:id":265086,
+        "ovtr:id":"6d5f880d-fa18-463a-855f-211bff994974"
     },
     "wof:country":"GR",
     "wof:geomhash":"3eea3c7404c0639cc8748815d4f390ef",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1343295955,
-    "wof:lastmodified":1566640707,
+    "wof:lastmodified":1796066469,
     "wof:name":"Antia",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"20.38367,38.20425,20.42367,38.24425",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8183595563283: \"c7e24850-0733-46d1-9391-a1c99a4f1ba6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":263215
+        "gn:id":263215,
+        "ovtr:id":"c7e24850-0733-46d1-9391-a1c99a4f1ba6"
     },
     "wof:country":"GR",
     "wof:geomhash":"436d27afefb05a98157a67a62500bcae",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1360221483,
-    "wof:lastmodified":1566641365,
+    "wof:lastmodified":1796066469,
     "wof:name":"Delaportata",
     "wof:parent_id":85684693,
     "wof:placetype":"locality",

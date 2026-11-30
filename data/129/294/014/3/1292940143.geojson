@@ -28,6 +28,12 @@
     "lbl:bbox":"24.44569,37.99064,24.48569,38.03064",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8225236512297: \"005482e7-d3b1-4bb7-86f3-852c57223b9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,7 +63,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257100
+        "gn:id":257100,
+        "ovtr:id":"005482e7-d3b1-4bb7-86f3-852c57223b9c"
     },
     "wof:country":"GR",
     "wof:geomhash":"a30300f39ebf8ce96d36752bf5c56af8",
@@ -70,7 +77,7 @@
         }
     ],
     "wof:id":1292940143,
-    "wof:lastmodified":1566640818,
+    "wof:lastmodified":1796066469,
     "wof:name":"Metochi",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

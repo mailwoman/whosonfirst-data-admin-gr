@@ -18,6 +18,12 @@
     "lbl:longitude":23.00417,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8885903803206: \"d78219aa-6214-4a92-b775-bb17acf589e2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":735870,
+        "ovtr:id":"d78219aa-6214-4a92-b775-bb17acf589e2",
         "qs_pg:id":552939
     },
     "wof:country":"GR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1125826905,
-    "wof:lastmodified":1566642021,
+    "wof:lastmodified":1796066469,
     "wof:name":"K\u00e1to Theodor\u00e1kion",
     "wof:parent_id":85684637,
     "wof:placetype":"locality",

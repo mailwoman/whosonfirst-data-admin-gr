@@ -29,6 +29,12 @@
     "lbl:bbox":"21.81333,37.81333,21.85333,37.85333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8775479024966: \"e3fe2a0b-f73b-4781-9f3b-624a70ebb422\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255460
+        "gn:id":255460,
+        "ovtr:id":"e3fe2a0b-f73b-4781-9f3b-624a70ebb422"
     },
     "wof:country":"GR",
     "wof:geomhash":"7ff1f6a5cfa7683e1a8f574b81d93a61",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1326964181,
-    "wof:lastmodified":1566640566,
+    "wof:lastmodified":1796066469,
     "wof:name":"Petas",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

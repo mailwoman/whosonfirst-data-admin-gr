@@ -16,6 +16,32 @@
     "lbl:longitude":23.728541,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=1175612731 name=The cradle of Western civilization language=eng privateuse=colloquial: \"One row is an epithet, four are Finnish case-inflected forms meaning via, in, to and from Athens, and one concatenates two names.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1175612731 name=Ateenan kautta language=fin privateuse=variant: \"One row is an epithet, four are Finnish case-inflected forms meaning via, in, to and from Athens, and one concatenates two names.\"",
+            "property":"name:fin_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1175612731 name=Ateenassa language=fin privateuse=variant: \"One row is an epithet, four are Finnish case-inflected forms meaning via, in, to and from Athens, and one concatenates two names.\"",
+            "property":"name:fin_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1175612731 name=Ateenaan language=fin privateuse=variant: \"One row is an epithet, four are Finnish case-inflected forms meaning via, in, to and from Athens, and one concatenates two names.\"",
+            "property":"name:fin_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1175612731 name=Ateenasta language=fin privateuse=variant: \"One row is an epithet, four are Finnish case-inflected forms meaning via, in, to and from Athens, and one concatenates two names.\"",
+            "property":"name:fin_x_variant"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=1175612731 name=Atenas - \u0391\u03b8\u03ae\u03bd\u03b1 language=glg privateuse=preferred: \"One row is an epithet, four are Finnish case-inflected forms meaning via, in, to and from Athens, and one concatenates two names.\"",
+            "property":"name:glg_x_preferred"
+        }
+    ],
     "mps:latitude":37.988579,
     "mps:longitude":23.728541,
     "mz:hierarchy_label":1,
@@ -205,8 +231,7 @@
         "Athens"
     ],
     "name:eng_x_colloquial":[
-        "Athinai",
-        "The cradle of Western civilization"
+        "Athinai"
     ],
     "name:eng_x_preferred":[
         "Athens"
@@ -246,11 +271,7 @@
         "Ateena"
     ],
     "name:fin_x_variant":[
-        "Ateenan kautta",
-        "Ateenassa",
-        "Ateenaan",
-        "ATEENA",
-        "Ateenasta"
+        "ATEENA"
     ],
     "name:fra_x_colloquial":[
         "Athenes"
@@ -284,9 +305,6 @@
     ],
     "name:gle_x_preferred":[
         "An Aithin"
-    ],
-    "name:glg_x_preferred":[
-        "Atenas - \u0391\u03b8\u03ae\u03bd\u03b1"
     ],
     "name:glg_x_variant":[
         "Atenas"
@@ -975,7 +993,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1690924098,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Athens",
     "wof:parent_id":85684697,

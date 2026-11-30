@@ -29,6 +29,12 @@
     "lbl:bbox":"21.63888,38.49639,21.67888,38.53639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8293207621111: \"b632ef44-75bc-4009-ac54-92b311e6a888\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256752
+        "gn:id":256752,
+        "ovtr:id":"b632ef44-75bc-4009-ac54-92b311e6a888"
     },
     "wof:country":"GR",
     "wof:geomhash":"d1dc3ce0e6cf63f897214195723a35ca",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226682103,
-    "wof:lastmodified":1566642409,
+    "wof:lastmodified":1796066469,
     "wof:name":"Morosklavon",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

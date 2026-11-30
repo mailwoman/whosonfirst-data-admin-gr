@@ -28,6 +28,12 @@
     "lbl:bbox":"21.62058,38.35297,21.66058,38.39297",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8339802923341: \"eb294d2a-df94-4573-bc91-b7c06e8e6878\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261675
+        "gn:id":261675,
+        "ovtr:id":"eb294d2a-df94-4573-bc91-b7c06e8e6878"
     },
     "wof:country":"GR",
     "wof:geomhash":"56b8451a76a5801a32d4a417c5369fc4",
@@ -54,7 +61,7 @@
         }
     ],
     "wof:id":1209649711,
-    "wof:lastmodified":1566641059,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kakaiika",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

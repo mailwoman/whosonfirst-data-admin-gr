@@ -28,6 +28,12 @@
     "lbl:bbox":"24.19542,38.10281,24.23542,38.14281",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8364701625795: \"990861bc-7c1b-4fc8-9577-5d70f3b9560f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -47,7 +53,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264981
+        "gn:id":264981,
+        "ovtr:id":"990861bc-7c1b-4fc8-9577-5d70f3b9560f"
     },
     "wof:country":"GR",
     "wof:geomhash":"7c55583750246b468f1058c2d5f4e5fa",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1209137419,
-    "wof:lastmodified":1566641096,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nimporio",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

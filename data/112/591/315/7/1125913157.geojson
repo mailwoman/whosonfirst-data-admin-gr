@@ -18,6 +18,12 @@
     "lbl:longitude":20.47111,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8429741114365: \"989c6984-9513-47ae-a4e9-83db58774943\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -53,6 +59,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":255861,
+        "ovtr:id":"989c6984-9513-47ae-a4e9-83db58774943",
         "qs_pg:id":543107
     },
     "wof:country":"GR",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1125913157,
-    "wof:lastmodified":1566641940,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pagkr\u00e1tai",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

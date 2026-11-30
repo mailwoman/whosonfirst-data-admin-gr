@@ -29,6 +29,12 @@
     "lbl:bbox":"24.06206,38.58115,24.10206,38.62115",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8955588402542: \"c60d3969-4b5a-4e88-a2cf-e539d5b15d75\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257273
+        "gn:id":257273,
+        "ovtr:id":"c60d3969-4b5a-4e88-a2cf-e539d5b15d75"
     },
     "wof:country":"GR",
     "wof:geomhash":"063fcf2e51b9f8d194cfe671368c5ae6",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209042849,
-    "wof:lastmodified":1566641126,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mendoulis",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

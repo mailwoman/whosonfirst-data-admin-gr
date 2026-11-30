@@ -18,6 +18,12 @@
     "lbl:longitude":20.53917,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8704062201195: \"68e95f4a-0e5e-4748-a837-85f788cb7d37\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -71,6 +77,7 @@
     "wof:concordances":{
         "gn:id":258304,
         "gp:id":955455,
+        "ovtr:id":"68e95f4a-0e5e-4748-a837-85f788cb7d37",
         "qs_pg:id":916904
     },
     "wof:country":"GR",
@@ -85,7 +92,7 @@
         }
     ],
     "wof:id":1125890925,
-    "wof:lastmodified":1566641844,
+    "wof:lastmodified":1796066469,
     "wof:name":"Limni",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

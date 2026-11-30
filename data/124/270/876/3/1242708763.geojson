@@ -28,6 +28,12 @@
     "lbl:bbox":"24.76773,35.32426,24.80773,35.36426",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8104631529708: \"1249a391-b631-457a-bda2-ff0cd764f67f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":262113
+        "gn:id":262113,
+        "ovtr:id":"1249a391-b631-457a-bda2-ff0cd764f67f"
     },
     "wof:country":"GR",
     "wof:geomhash":"7bef1984143c12b50808b131b2c89146",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1242708763,
-    "wof:lastmodified":1566642251,
+    "wof:lastmodified":1796066469,
     "wof:name":"Garazon",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

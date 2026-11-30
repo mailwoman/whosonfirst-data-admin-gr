@@ -29,6 +29,12 @@
     "lbl:bbox":"22.10003,39.11442,22.14003,39.15442",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8165298371912: \"c3b3ff50-49e1-408e-951e-9445e99561fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260545
+        "gn:id":260545,
+        "ovtr:id":"c3b3ff50-49e1-408e-951e-9445e99561fd"
     },
     "wof:country":"GR",
     "wof:geomhash":"63eeb95eb1192ac560c1973667b09673",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1242808735,
-    "wof:lastmodified":1566642196,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Ktimeni",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

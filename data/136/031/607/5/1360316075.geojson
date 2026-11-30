@@ -29,6 +29,12 @@
     "lbl:bbox":"24.06881,38.56896,24.10881,38.60896",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8498733785131: \"acdd2bcd-bd2b-44cc-b323-4182bd17957b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260548
+        "gn:id":260548,
+        "ovtr:id":"acdd2bcd-bd2b-44cc-b323-4182bd17957b"
     },
     "wof:country":"GR",
     "wof:geomhash":"df12410312587829ec8b04d2dfc1bb40",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1360316075,
-    "wof:lastmodified":1566641371,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Kourounion",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

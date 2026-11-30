@@ -18,6 +18,12 @@
     "lbl:longitude":24.3,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8663244868793: \"fe045fff-2e03-4238-b503-fab8c1f1fffa\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -93,6 +99,7 @@
     "wof:concordances":{
         "gn:id":259285,
         "gp:id":954074,
+        "ovtr:id":"fe045fff-2e03-4238-b503-fab8c1f1fffa",
         "qs_pg:id":916977,
         "wd:id":"Q1784433"
     },
@@ -108,7 +115,7 @@
         }
     ],
     "wof:id":1125853115,
-    "wof:lastmodified":1690924791,
+    "wof:lastmodified":1796066469,
     "wof:name":"Korisia",
     "wof:parent_id":85684659,
     "wof:placetype":"locality",

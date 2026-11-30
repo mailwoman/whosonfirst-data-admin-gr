@@ -28,6 +28,12 @@
     "lbl:bbox":"23.67746,38.60051,23.71746,38.64051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8633459269908: \"8408c2f6-09fb-4099-a1d9-734625cf53f6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -141,7 +147,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255072
+        "gn:id":255072,
+        "ovtr:id":"8408c2f6-09fb-4099-a1d9-734625cf53f6"
     },
     "wof:country":"GR",
     "wof:geomhash":"9fc04e1104ca482f4e886d7fee2127a5",
@@ -154,7 +161,7 @@
         }
     ],
     "wof:id":1310341625,
-    "wof:lastmodified":1566641341,
+    "wof:lastmodified":1796066469,
     "wof:name":"Platania",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

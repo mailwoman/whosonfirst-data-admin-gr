@@ -29,6 +29,12 @@
     "lbl:bbox":"21.91579,38.57678,21.95579,38.61678",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8424006726077: \"c03a8453-bafe-42e2-b0e4-65845ff66573\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260569
+        "gn:id":260569,
+        "ovtr:id":"c03a8453-bafe-42e2-b0e4-65845ff66573"
     },
     "wof:country":"GR",
     "wof:geomhash":"59002be1b6d99d2e5f8c86e8076e4896",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293523985,
-    "wof:lastmodified":1566640810,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Khora",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

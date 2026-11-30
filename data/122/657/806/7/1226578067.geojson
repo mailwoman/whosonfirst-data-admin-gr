@@ -28,6 +28,12 @@
     "lbl:bbox":"24.04677,38.57016,24.08677,38.61016",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8158013831523: \"958919d1-6dc5-4a81-943f-947026da50cc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":253022
+        "gn:id":253022,
+        "ovtr:id":"958919d1-6dc5-4a81-943f-947026da50cc"
     },
     "wof:country":"GR",
     "wof:geomhash":"ecdfe0e28804ee6c5de21480fa685242",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226578067,
-    "wof:lastmodified":1566642428,
+    "wof:lastmodified":1796066469,
     "wof:name":"Taxiarkhai",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

@@ -18,6 +18,12 @@
     "lbl:longitude":23.61667,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205156230079: \"17eb23fc-a178-451c-98a8-ffb57ec3aa2d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -66,6 +72,7 @@
     "wof:concordances":{
         "gn:id":253244,
         "gp:id":962855,
+        "ovtr:id":"17eb23fc-a178-451c-98a8-ffb57ec3aa2d",
         "qs_pg:id":423821
     },
     "wof:country":"GR",
@@ -80,7 +87,7 @@
         }
     ],
     "wof:id":1125936193,
-    "wof:lastmodified":1566641621,
+    "wof:lastmodified":1796066469,
     "wof:name":"Stavros",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

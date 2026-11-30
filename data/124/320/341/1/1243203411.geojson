@@ -28,6 +28,12 @@
     "lbl:bbox":"20.6215,39.07556,20.6615,39.11556",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8906117523902: \"2b17ae97-4e4b-4f51-beb3-41f560ae8e2e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -48,7 +54,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":445295
+        "gn:id":445295,
+        "ovtr:id":"2b17ae97-4e4b-4f51-beb3-41f560ae8e2e"
     },
     "wof:country":"GR",
     "wof:geomhash":"3ae0ca78aeded85273cdc4e78c7b8086",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1243203411,
-    "wof:lastmodified":1566642275,
+    "wof:lastmodified":1796066469,
     "wof:name":"Pournari",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",

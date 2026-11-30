@@ -29,6 +29,12 @@
     "lbl:bbox":"26.49108,37.61025,26.53108,37.65025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8169918629601: \"95d93c6d-c7b5-413b-bb46-f8becbd8d52d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -36,7 +42,8 @@
     "wof:belongsto":[],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6693182
+        "gn:id":6693182,
+        "ovtr:id":"95d93c6d-c7b5-413b-bb46-f8becbd8d52d"
     },
     "wof:country":"GR",
     "wof:geomhash":"9f508a1cb4bdf4809b3f159fcafd0fec",
@@ -49,7 +56,7 @@
         }
     ],
     "wof:id":1343292791,
-    "wof:lastmodified":1566640714,
+    "wof:lastmodified":1796066469,
     "wof:name":"Chrysomelia",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

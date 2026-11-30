@@ -29,6 +29,12 @@
     "lbl:bbox":"25.27868,35.19968,25.31868,35.23968",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8577423683624: \"194b5008-a730-40f7-b496-9c6381f4fe06\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264735
+        "gn:id":264735,
+        "ovtr:id":"194b5008-a730-40f7-b496-9c6381f4fe06"
     },
     "wof:country":"GR",
     "wof:geomhash":"1fafb5f76510fab3891fd3e2be7481ae",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1209850655,
-    "wof:lastmodified":1566641084,
+    "wof:lastmodified":1796066469,
     "wof:name":"Apostoloi",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

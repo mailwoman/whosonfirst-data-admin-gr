@@ -18,6 +18,12 @@
     "lbl:longitude":24.9357,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8474928200183: \"0dbe6aa4-5aac-402e-92cc-2b5303c762c1\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -57,6 +63,7 @@
     "wof:concordances":{
         "gn:id":265196,
         "gp:id":945488,
+        "ovtr:id":"0dbe6aa4-5aac-402e-92cc-2b5303c762c1",
         "qs_pg:id":987826
     },
     "wof:country":"GR",
@@ -71,7 +78,7 @@
         }
     ],
     "wof:id":1125950671,
-    "wof:lastmodified":1566641667,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ambelouzos",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

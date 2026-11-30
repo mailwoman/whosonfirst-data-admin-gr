@@ -28,6 +28,12 @@
     "lbl:bbox":"21.93315,40.12051,21.97315,40.16051",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8503391846931: \"7bc5d836-b2de-4bd0-8f6f-881ae35dbaf9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":734524
+        "gn:id":734524,
+        "ovtr:id":"7bc5d836-b2de-4bd0-8f6f-881ae35dbaf9"
     },
     "wof:country":"GR",
     "wof:geomhash":"1e274bb9e28add556e55f2cee6c6ccac",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1259916895,
-    "wof:lastmodified":1566642301,
+    "wof:lastmodified":1796066469,
     "wof:name":"Polyracho",
     "wof:parent_id":85684627,
     "wof:placetype":"locality",

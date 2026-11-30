@@ -28,6 +28,12 @@
     "lbl:bbox":"23.68496,35.26602,23.72496,35.30602",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8619028037517: \"6660f153-5fde-4bae-9a1d-ed134690ae22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261697
+        "gn:id":261697,
+        "ovtr:id":"6660f153-5fde-4bae-9a1d-ed134690ae22"
     },
     "wof:country":"GR",
     "wof:geomhash":"28c3951ce389a4ae5345bbb334a11641",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327463241,
-    "wof:lastmodified":1566640533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kadhros",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

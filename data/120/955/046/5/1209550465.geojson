@@ -29,6 +29,12 @@
     "lbl:bbox":"24.754,35.13139,24.794,35.17139",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700764229958: \"86cf41eb-dff6-4f6e-b1e7-28eb48b01d90\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":264692
+        "gn:id":264692,
+        "ovtr:id":"86cf41eb-dff6-4f6e-b1e7-28eb48b01d90"
     },
     "wof:country":"GR",
     "wof:geomhash":"548129636160cbdf7e8e68c02e056efa",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209550465,
-    "wof:lastmodified":1566641064,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ardhaktos",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

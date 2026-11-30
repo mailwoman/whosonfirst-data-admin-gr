@@ -18,6 +18,12 @@
     "lbl:longitude":23.06667,
     "lbl:max_zoom":17.0,
     "lbl:min_zoom":12.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8203565988715: \"34114aaf-4eb7-401d-96e2-22bc0fb99be2\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -59,6 +65,7 @@
     "wof:concordances":{
         "gn:id":256477,
         "gp:id":958237,
+        "ovtr:id":"34114aaf-4eb7-401d-96e2-22bc0fb99be2",
         "qs_pg:id":942377
     },
     "wof:country":"GR",
@@ -73,7 +80,7 @@
         }
     ],
     "wof:id":1125869729,
-    "wof:lastmodified":1566641803,
+    "wof:lastmodified":1796066469,
     "wof:name":"Neos Pirgos",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

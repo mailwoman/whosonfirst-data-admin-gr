@@ -16,6 +16,12 @@
     "lbl:longitude":22.876518,
     "lbl:max_zoom":15.0,
     "lbl:min_zoom":10.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101857573 name=\u039d\u03bf\u03bc\u03cc\u03c2 \u039a\u03b9\u03bb\u03ba\u03af\u03c2 language=ell privateuse=variant: \"\u039d\u03bf\u03bc\u03cc\u03c2 \u039a\u03b9\u03bb\u03ba\u03af\u03c2 means Kilkis Prefecture, the former regional unit, not the town.\"",
+            "property":"name:ell_x_variant"
+        }
+    ],
     "mps:latitude":40.993782,
     "mps:longitude":22.876518,
     "mz:hierarchy_label":1,
@@ -64,7 +70,6 @@
         "\u039a\u03b9\u03bb\u03ba\u03af\u03c2"
     ],
     "name:ell_x_variant":[
-        "\u039d\u03bf\u03bc\u03cc\u03c2 \u039a\u03b9\u03bb\u03ba\u03af\u03c2",
         "Kilk\u00eds"
     ],
     "name:eng_x_preferred":[
@@ -275,7 +280,7 @@
         }
     ],
     "wof:id":101857573,
-    "wof:lastmodified":1690924157,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u039a\u0399\u039b\u039a\u0399\u03a3",
     "wof:parent_id":85684637,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"21.45872,38.79732,21.49872,38.83732",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8197483773761: \"a54348d9-7513-4037-9485-fce74c56fd1e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -46,7 +52,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":9781705
+        "gn:id":9781705,
+        "ovtr:id":"a54348d9-7513-4037-9485-fce74c56fd1e"
     },
     "wof:country":"GR",
     "wof:geomhash":"feef1cd26167927f9547e35b5e60f522",
@@ -59,7 +66,7 @@
         }
     ],
     "wof:id":1276911705,
-    "wof:lastmodified":1566641032,
+    "wof:lastmodified":1796066469,
     "wof:name":"Platanos Ambelion",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

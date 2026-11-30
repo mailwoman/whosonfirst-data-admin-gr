@@ -29,6 +29,12 @@
     "lbl:bbox":"21.65778,37.46002,21.69778,37.50002",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8413650334084: \"7e94cac6-e849-46d0-884f-e00c36e95a89\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":253672
+        "gn:id":253672,
+        "ovtr:id":"7e94cac6-e849-46d0-884f-e00c36e95a89"
     },
     "wof:country":"GR",
     "wof:geomhash":"75a8fe1eac1f4148408a28a42b859898",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1193168633,
-    "wof:lastmodified":1566641189,
+    "wof:lastmodified":1796066469,
     "wof:name":"Skhinoi",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

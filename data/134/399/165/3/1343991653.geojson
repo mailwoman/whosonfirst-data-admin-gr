@@ -28,6 +28,12 @@
     "lbl:bbox":"22.51313,36.77319,22.55313,36.81319",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8796955845132: \"d617dfce-7c01-43eb-94a2-f4f8179eb634\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257630
+        "gn:id":257630,
+        "ovtr:id":"d617dfce-7c01-43eb-94a2-f4f8179eb634"
     },
     "wof:country":"GR",
     "wof:geomhash":"9e4aef6dd2614997875434fb0a0cd8c6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343991653,
-    "wof:lastmodified":1566640620,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maroulia",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

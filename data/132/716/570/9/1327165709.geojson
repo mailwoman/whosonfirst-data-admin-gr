@@ -28,6 +28,12 @@
     "lbl:bbox":"22.14903,38.47025,22.18903,38.51025",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8186290435532: \"89169bce-b71a-4b24-9480-07c1cdb923ae\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -52,7 +58,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265497
+        "gn:id":265497,
+        "ovtr:id":"89169bce-b71a-4b24-9480-07c1cdb923ae"
     },
     "wof:country":"GR",
     "wof:geomhash":"9def508c29ce4f9649b2ad0f665e6195",
@@ -65,7 +72,7 @@
         }
     ],
     "wof:id":1327165709,
-    "wof:lastmodified":1566640589,
+    "wof:lastmodified":1796066469,
     "wof:name":"Aigytio",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

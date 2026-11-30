@@ -29,6 +29,12 @@
     "lbl:bbox":"24.92772,35.1051,24.96772,35.1451",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8984018838038: \"2ad6e1c9-f6f2-4eb3-935c-0337a40e2a16\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261001
+        "gn:id":261001,
+        "ovtr:id":"2ad6e1c9-f6f2-4eb3-935c-0337a40e2a16"
     },
     "wof:country":"GR",
     "wof:geomhash":"ba8ad5c8a5e230c8b09241b8a7828a56",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1209451515,
-    "wof:lastmodified":1566641149,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kardhamiana",
     "wof:parent_id":85633171,
     "wof:placetype":"locality",

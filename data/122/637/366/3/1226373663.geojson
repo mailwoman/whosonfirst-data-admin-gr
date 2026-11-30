@@ -28,6 +28,12 @@
     "lbl:bbox":"21.67028,37.79994,21.71028,37.83994",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8418046852800: \"ba1c2752-233e-4603-8e77-b78010285262\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":260105
+        "gn:id":260105,
+        "ovtr:id":"ba1c2752-233e-4603-8e77-b78010285262"
     },
     "wof:country":"GR",
     "wof:geomhash":"a37be04726127ffc552669fd0cae9389",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1226373663,
-    "wof:lastmodified":1566642485,
+    "wof:lastmodified":1796066469,
     "wof:name":"Panopoulo",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

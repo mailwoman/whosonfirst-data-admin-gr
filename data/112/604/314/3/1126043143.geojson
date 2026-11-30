@@ -18,6 +18,12 @@
     "lbl:longitude":21.48833,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8415724000678: \"0c9a9d49-c3e2-4d35-bfbd-53d2bcf1b693\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":264867,
+        "ovtr:id":"0c9a9d49-c3e2-4d35-bfbd-53d2bcf1b693",
         "qs_pg:id":546940
     },
     "wof:country":"GR",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1126043143,
-    "wof:lastmodified":1566641731,
+    "wof:lastmodified":1796066469,
     "wof:name":"\u00c1no Palaiokary\u00e1",
     "wof:parent_id":85684685,
     "wof:placetype":"locality",

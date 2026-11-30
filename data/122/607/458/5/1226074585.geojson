@@ -28,6 +28,12 @@
     "lbl:bbox":"25.16166,35.11287,25.20166,35.15287",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8062765137199: \"3d5a631c-f5e9-4f57-b503-400198a31c43\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":265137
+        "gn:id":265137,
+        "ovtr:id":"3d5a631c-f5e9-4f57-b503-400198a31c43"
     },
     "wof:country":"GR",
     "wof:geomhash":"4870070b1ab9c36f128ce0b12e13cb5a",
@@ -66,7 +73,7 @@
         }
     ],
     "wof:id":1226074585,
-    "wof:lastmodified":1566642501,
+    "wof:lastmodified":1796066469,
     "wof:name":"Amourgelles",
     "wof:parent_id":85684655,
     "wof:placetype":"locality",

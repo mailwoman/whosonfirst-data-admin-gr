@@ -18,6 +18,12 @@
     "lbl:longitude":21.15611,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8845428594963: \"ed9ec0a3-18a2-47b6-ad77-987f6aa893bc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -47,6 +53,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":445078,
+        "ovtr:id":"ed9ec0a3-18a2-47b6-ad77-987f6aa893bc",
         "qs_pg:id":548363
     },
     "wof:country":"GR",
@@ -61,7 +68,7 @@
         }
     ],
     "wof:id":1126044197,
-    "wof:lastmodified":1566641738,
+    "wof:lastmodified":1796066469,
     "wof:name":"Elaioch\u00f3rion",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

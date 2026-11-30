@@ -26,6 +26,12 @@
     "lbl:bbox":"26.28485,37.62336,26.32485,37.66336",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8102375870745: \"618bb115-9a10-4ab7-bfbc-91ee78b418b4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -45,7 +51,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":11265950
+        "gn:id":11265950,
+        "ovtr:id":"618bb115-9a10-4ab7-bfbc-91ee78b418b4"
     },
     "wof:country":"GR",
     "wof:geomhash":"cb99609666a8092ec36881dad3f69ab7",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1276152055,
-    "wof:lastmodified":1566640999,
+    "wof:lastmodified":1796066469,
     "wof:name":"Katafygio",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

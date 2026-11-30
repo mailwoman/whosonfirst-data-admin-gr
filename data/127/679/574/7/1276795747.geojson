@@ -28,6 +28,12 @@
     "lbl:bbox":"23.64483,38.58238,23.68483,38.62238",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8600828298957: \"f4d039db-85ed-4a7c-828d-51a445690f22\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":257942
+        "gn:id":257942,
+        "ovtr:id":"f4d039db-85ed-4a7c-828d-51a445690f22"
     },
     "wof:country":"GR",
     "wof:geomhash":"af56fc9251a1b9933c7e05fee5aa8c2b",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276795747,
-    "wof:lastmodified":1566641008,
+    "wof:lastmodified":1796066469,
     "wof:name":"Makrimalli",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

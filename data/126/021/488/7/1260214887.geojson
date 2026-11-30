@@ -28,6 +28,12 @@
     "lbl:bbox":"23.83241,38.54948,23.87241,38.58948",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8232582087922: \"3acf7f92-6ad9-4a7f-850d-2e7448db94c5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -51,7 +57,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":261238
+        "gn:id":261238,
+        "ovtr:id":"3acf7f92-6ad9-4a7f-850d-2e7448db94c5"
     },
     "wof:country":"GR",
     "wof:geomhash":"2010972319f39ea938c456c29e498292",
@@ -64,7 +71,7 @@
         }
     ],
     "wof:id":1260214887,
-    "wof:lastmodified":1566641237,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kambia",
     "wof:parent_id":85684681,
     "wof:placetype":"locality",

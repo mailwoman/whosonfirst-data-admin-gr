@@ -29,6 +29,12 @@
     "lbl:bbox":"21.79861,37.47052,21.83861,37.51052",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8745034095273: \"2b423b3a-0b5e-434b-bd0f-b00d7f677c0e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":256921
+        "gn:id":256921,
+        "ovtr:id":"2b423b3a-0b5e-434b-bd0f-b00d7f677c0e"
     },
     "wof:country":"GR",
     "wof:geomhash":"26f7070c18dcad9119fca66d92345a00",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1293917135,
-    "wof:lastmodified":1566640792,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mironia",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

@@ -28,6 +28,12 @@
     "lbl:bbox":"22.42162,37.4981,22.46162,37.5381",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8379570736264: \"b9998db7-809e-44a3-8085-fad986b05b40\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -69,7 +75,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":251222
+        "gn:id":251222,
+        "ovtr:id":"b9998db7-809e-44a3-8085-fad986b05b40"
     },
     "wof:country":"GR",
     "wof:geomhash":"864bb78ee50fb411ddd6c856a78dd2bd",
@@ -82,7 +89,7 @@
         }
     ],
     "wof:id":1276803911,
-    "wof:lastmodified":1566640952,
+    "wof:lastmodified":1796066469,
     "wof:name":"Zevgolateio",
     "wof:parent_id":85684643,
     "wof:placetype":"locality",

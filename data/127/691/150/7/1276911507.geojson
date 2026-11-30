@@ -28,6 +28,12 @@
     "lbl:bbox":"22.25315,38.15107,22.29315,38.19107",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8315275516447: \"7e69c590-1b56-4b85-99cc-5b9ef0d72c33\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":255769
+        "gn:id":255769,
+        "ovtr:id":"7e69c590-1b56-4b85-99cc-5b9ef0d72c33"
     },
     "wof:country":"GR",
     "wof:geomhash":"058351019e9192f7bf8210ee0955a66f",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1276911507,
-    "wof:lastmodified":1566641028,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paralia Platanou",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

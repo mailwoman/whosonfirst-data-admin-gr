@@ -28,6 +28,12 @@
     "lbl:bbox":"24.91394,37.80216,24.95394,37.84216",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8509592859148: \"6fa7b52a-87b0-423a-aa6f-4c2f26e9cc30\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":251680
+        "gn:id":251680,
+        "ovtr:id":"6fa7b52a-87b0-423a-aa6f-4c2f26e9cc30"
     },
     "wof:country":"GR",
     "wof:geomhash":"556df51af709e3cfd01f547b4b80c9b4",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1310436465,
-    "wof:lastmodified":1566641321,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vrachnou",
     "wof:parent_id":85684659,
     "wof:placetype":"locality",

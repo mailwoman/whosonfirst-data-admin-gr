@@ -28,6 +28,12 @@
     "lbl:bbox":"22.11067,38.15969,22.15067,38.19969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8712418681148: \"4434cec7-47b0-4beb-bb69-8d040085976a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -49,7 +55,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":254023
+        "gn:id":254023,
+        "ovtr:id":"4434cec7-47b0-4beb-bb69-8d040085976a"
     },
     "wof:country":"GR",
     "wof:geomhash":"57d8efbe604f39d9bee189c51c817b65",
@@ -62,7 +69,7 @@
         }
     ],
     "wof:id":1327064699,
-    "wof:lastmodified":1566640461,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kato Fteri",
     "wof:parent_id":85684621,
     "wof:placetype":"locality",

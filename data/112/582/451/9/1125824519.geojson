@@ -18,6 +18,12 @@
     "lbl:longitude":20.77278,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8330274192579: \"d6a8bb4f-6ce0-47cc-9911-c6106ec4bd94\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":11.0,
@@ -60,6 +66,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":265457,
+        "ovtr:id":"d6a8bb4f-6ce0-47cc-9911-c6106ec4bd94",
         "qs_pg:id":79844
     },
     "wof:country":"GR",
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":1125824519,
-    "wof:lastmodified":1566642022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Achlad\u00e9ai",
     "wof:parent_id":85684631,
     "wof:placetype":"locality",
